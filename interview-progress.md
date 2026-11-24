@@ -90,3 +90,10 @@ Use [diagnostic set 1](interview-diagnostic-01.md) for broad coverage, then batc
 ## 2026-10-15 follow-up clarification
 
 Caching: the original question did not explicitly state cache-aside fallback. Habiba interpreted cache-entry deletion as customer deletion and thought a cache miss would mean no GET result even with a surviving DB row. Clarify DB fallback on a miss, invalidation versus entity deletion, and stale repopulation before commit; do not score a response to an ambiguous premise. HashMap: she correctly recognizes linked-list chaining and requests a visual explanation of tree bins versus open addressing. JPA: requests concrete fetch join, entity graph, and projection examples for a self-referencing parent/children User model.
+
+
+## 2026-11-24 comprehensive diagnostic prepared
+
+[Three-part diagnostic](Interview-Exams/Diagnostic-2026-11-24/README.md): 40 + 44 + 43 questions covering all 52 indexed areas, plus four optional GH-600 prompts kept separate. Coding/SQL problem-solving is deferred; database theory remains included. Each item records **Sure / Unsure / DK** independently of correctness, with short answers only. [Question log](Interview-Exams/Diagnostic-2026-11-24/Answers.csv) and [coverage map](Interview-Exams/Diagnostic-2026-11-24/Coverage.md) preserve IDs and future evidence.
+
+Status: available, not yet answered. **No historical scores, mastery claims, or assessed-breadth totals changed.** Raw MCQ screening accuracy is separate from this file's 0–4 explanation/tradeoff rubric. Daily lessons should use actual results recorded in the [review queue](Interview-Exams/Diagnostic-2026-11-24/Daily-Review-Queue.md), not assume that an unassessed topic is a gap.
