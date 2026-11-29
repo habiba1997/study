@@ -45,3 +45,10 @@ In live interviews (updated 2026-10-15): send batches of 2–3 discussion questi
 
 - [Valeo exam practice gaps](Domains/Valeo-Exam-Follow-Up-2026-11-13.md): unassessed topic targets plus observed FizzBuzz and SQL errors; retest before scoring.
 - [Complete exam question bank and answer key](../Interview-Exams/Valeo-Babelio-2026-11-13.md): 26 distinct prompts with short explanations. Repeated screenshots are combined.
+
+## 2026-11-29 system design and AI revision
+
+- [Terminology recall bank](Terminology/System-Design-and-AI-Recall.md): 64 terms covering the two screenshots, provisional production engineering reading leads and supporting vocabulary; use existing recall history for known gaps.
+- [Detailed domain notes](Domains/System-Design-and-AI-Concepts.md): mechanisms, trade-offs, interview scenarios and source limitations.
+- [Hands-on system design labs](Hands-On/System-Design-Labs.md): circuit breakers and WebSockets are priority practice; additional topics are unassessed until demonstrated.
+- [Original 52-topic index](../interview-topic-index.md) retained. Four LinkedIn posts still need readable sources. No new schedule or mastery scores are established.

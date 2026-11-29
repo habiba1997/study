@@ -86,6 +86,20 @@ The five uploaded study files were byte-for-byte identical to the repository cop
 
 Then use [important distinctions](#important-distinctions-and-source-caveats), [practice order](#practice-order-and-session-format), and the source inventories below to locate material.
 
+## Supplemental terminology and depth (2026-11-29)
+
+The original 52 areas remain unchanged. Use the [front-page terminology tables](README.md#terminologies-and-interview-recall), [recall bank](Gaps/Terminology/System-Design-and-AI-Recall.md), [domain scenarios](Gaps/Domains/System-Design-and-AI-Concepts.md) and [hands-on labs](Gaps/Hands-On/System-Design-Labs.md). Cross-reference existing areas rather than renumber them. Terms below are revision targets, not newly scored weaknesses.
+
+| Area(s) | Added or revisited terminology |
+|---|---|
+| 03, 06, 15, 46, 48 | Consistent hashing, memory locality, cache representation, sharding and query locality |
+| 09, 12, 21, 28, 33 | Rate limiting, circuit breaker, WebSockets, leader election, fencing, load shedding, workload isolation |
+| 13, 40–43 | Indexes, query plans, transaction and lock contention, MVCC |
+| 21–25, 47 | CAP, pub/sub, Saga, idempotency, outbox, backpressure, consumer lag |
+| 18, 27–29, 44, 48 | Durable execution, batch and stream processing, capacity planning, precomputation, blast radius, tracing, replay |
+| 35 (also 06, 28) | All 15 AI engineering concepts: tokens, embeddings, attention, transformer, next-token prediction, temperature, context window, training, fine-tuning, RAG, vector search, hallucination, tool calling, gradient descent, quantization |
+
+
 ## 01 Java foundations and OOP
 
 Sources: J, N, P pp. 13–20, H, C.
