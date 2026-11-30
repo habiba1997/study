@@ -409,3 +409,78 @@ D. Both guarantee exactly-once processing
 
 **Your answer:** True / False  
 **Confidence:** Sure / Unsure / DK
+
+## Additional caching and system-design case-study questions
+
+### 44. A read-heavy product catalogue uses cache-aside. What happens on a cache miss?
+
+
+
+A. The cache independently commits a database transaction  
+B. The application reads the source of truth, returns the value and populates the cache  
+C. The cache broadcasts the key to every subscriber  
+D. The database is bypassed permanently
+
+**Your answer:** A / B / C / D  
+**Confidence:** Sure / Unsure / DK
+
+### 45. A cache expires for a very popular key and thousands of requests query the database simultaneously. Which pattern coordinates concurrent misses so one load serves the waiting requests?
+
+
+
+A. Write-around  
+B. Request coalescing / single-flight  
+C. Write-behind  
+D. Sharding
+
+**Your answer:** A / B / C / D  
+**Confidence:** Sure / Unsure / DK
+
+### 46. A system must keep frequently read cache values close to current database values by sending writes to both within the write path. Which cache pattern is this?
+
+
+
+A. Write-through  
+B. Write-around  
+C. Refresh-ahead  
+D. Read-only
+
+**Your answer:** A / B / C / D  
+**Confidence:** Sure / Unsure / DK
+
+### 47. A service wants to invalidate cached data reliably after a database commit, even if the application process crashes after committing. Which design is stronger than a best-effort direct cache delete?
+
+
+
+A. Delete cache before DB commit and assume no race  
+B. Use a durable outbox/change event and version-aware invalidation or refresh  
+C. Use a larger local cache  
+D. Disable cache expiration
+
+**Your answer:** A / B / C / D  
+**Confidence:** Sure / Unsure / DK
+
+### 48. A team replaces a legacy service gradually, routing selected endpoints to the new implementation while both systems coexist. Which approach is this?
+
+
+
+A. Strangler Fig  
+B. Prototype  
+C. Observer  
+D. Write-behind
+
+**Your answer:** A / B / C / D  
+**Confidence:** Sure / Unsure / DK
+
+### 49. A company-specific engineering article describes Shopify transactions, Netflix durable execution, Uber Eats sharding, Google blast-radius control and Discord tracing. What is the right way to use these examples in a system-design interview?
+
+
+
+A. Claim the exact implementation details without reading the source  
+B. Treat each company as a formal GoF design pattern  
+C. Use them as case-study prompts: explain problem, constraints, trade-offs and evidence; verify details in the original article  
+D. Assume every company uses the same architecture
+
+**Your answer:** A / B / C / D  
+**Confidence:** Sure / Unsure / DK
+

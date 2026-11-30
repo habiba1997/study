@@ -111,6 +111,13 @@ Start with the [52-topic interview index](interview-topic-index.md), [gap histor
 
 Detailed learning path: [Redis as a queue and scheduler](Gaps/Domains/Redis-Queue-and-Scheduler.md). This is an explicitly requested depth gap; understanding and hands-on implementation have not yet been assessed.
 
+### New large learning gaps
+
+- [Concurrency and race conditions](Gaps/Domains/Concurrency-and-Race-Conditions.md)
+- [Caching patterns A–Z](Gaps/Domains/Caching-Patterns-A-to-Z.md)
+- [Microservices and system-design patterns](Gaps/Domains/Microservices-and-System-Design-Patterns.md)
+- [Updated three-part diagnostic: 144 questions](Interview-Exams/Diagnostic-2026-11-24/README.md)
+
 ### Production case-study reading list
 
 - Shopify — Transactions and lock contention

@@ -104,6 +104,13 @@ The original 52 areas remain unchanged. Use the [front-page terminology tables](
 
 See [Redis as a queue and scheduler](Gaps/Domains/Redis-Queue-and-Scheduler.md) and the [Redis queue terminology bank](Gaps/Terminology/System-Design-and-AI-Recall.md#redis-queue-and-scheduler-terminology). Cross-reference existing areas 15 (caching), 21 (distributed systems), 22 (messaging), 24 (outbox/idempotency), 27 (batch/background jobs), and 28 (operations). This adds depth without renumbering the original 52 areas.
 
+## Supplemental topics — source-based gaps (2026-11-30)
+
+- [Concurrency and race conditions](Gaps/Domains/Concurrency-and-Race-Conditions.md): areas 07, 21, 22, 24, 42, 43, 47.
+- [Caching patterns A–Z](Gaps/Domains/Caching-Patterns-A-to-Z.md): area 15 plus consistency, invalidation and operations in 21/28.
+- [Microservices and system-design patterns](Gaps/Domains/Microservices-and-System-Design-Patterns.md): areas 21–29, 42, 46–48.
+- [Three-part diagnostic, expanded to 144 questions](Interview-Exams/Diagnostic-2026-11-24/README.md). Existing 52 area numbering remains unchanged.
+
 ## 01 Java foundations and OOP
 
 Sources: J, N, P pp. 13–20, H, C.

@@ -414,3 +414,78 @@ D. Strangler Fig, with explicit routing, compatibility, and rollback planning
 
 **Your answer:** A / B / C / D  
 **Confidence:** Sure / Unsure / DK
+
+## Additional distributed concurrency and messaging questions
+
+### 45. A Kafka consumer commits its business database transaction, then crashes before committing the offset. On restart, the event is delivered again. What design expectation is correct?
+
+
+
+A. Exactly-once execution is automatic  
+B. Duplicate delivery is possible; make the consumer idempotent or deduplicate transactionally  
+C. Kafka deletes the database row  
+D. The producer confirm prevents redelivery
+
+**Your answer:** A / B / C / D  
+**Confidence:** Sure / Unsure / DK
+
+### 46. A database transaction updates an order and must publish OrderCreated without a dual-write loss window. Which pattern is most appropriate?
+
+
+
+A. Transactional outbox  
+B. Cache-aside  
+C. Circuit breaker  
+D. Read-through cache
+
+**Your answer:** A / B / C / D  
+**Confidence:** Sure / Unsure / DK
+
+### 47. Two scheduler instances query the same due jobs from a sorted set, then separately remove and enqueue them. What is the main risk?
+
+
+
+A. A SQL phantom read only  
+B. Both schedulers may enqueue the same job; claim and transfer need atomic coordination  
+C. Redis automatically serializes the whole workflow  
+D. The sorted set guarantees a single scheduler
+
+**Your answer:** A / B / C / D  
+**Confidence:** Sure / Unsure / DK
+
+### 48. A worker processes a message successfully but crashes before acknowledging it. What should an at-least-once queue design expect?
+
+
+
+A. The job is permanently lost  
+B. The broker always knows the external side effect committed  
+C. The job may be delivered again, so the handler must be idempotent  
+D. The broker rolls back the database automatically
+
+**Your answer:** A / B / C / D  
+**Confidence:** Sure / Unsure / DK
+
+### 49. A Redis Stream consumer group has delivered an entry, but the worker died before XACK. Which mechanism helps another worker recover the pending entry after it has been idle long enough?
+
+
+
+A. XADD  
+B. XAUTOCLAIM  
+C. PUBLISH  
+D. FLUSHALL
+
+**Your answer:** A / B / C / D  
+**Confidence:** Sure / Unsure / DK
+
+### 50. A former leader pauses, loses its lease, and resumes after another leader is elected. What helps prevent the stale leader from writing?
+
+
+
+A. A longer client timeout  
+B. A fencing token checked by the protected resource  
+C. A local synchronized method  
+D. A cache TTL alone
+
+**Your answer:** A / B / C / D  
+**Confidence:** Sure / Unsure / DK
+

@@ -516,6 +516,76 @@ Correct answers with concise explanations. Options are fixed for this version. D
 
 **Answer: False.** Capabilities vary by product and topology; neither statement is a defining rule.
 
+## Added questions — 30 November 2026
+
+### E1-Q41 — Lost update
+
+**Answer:** B. Both transactions overwrite the value computed from the same prior state; one decrement is lost.
+
+### E1-Q42 — Coupon limit invariant
+
+**Answer:** B. Enforce the limit at the database boundary, for example a conditional update with remaining_count > 0 or a transactionally protected unique/limit design. Application-only checks race across pods.
+
+### E1-Q43 — Non-repeatable read
+
+**Answer:** B. The same row is read twice and a concurrent committed update changes the value between reads.
+
+### E1-Q44 — Visibility
+
+**Answer:** B. Without a happens-before edge (for example volatile, synchronization, or an atomic), another thread is not guaranteed to observe the write.
+
+### E1-Q45 — Deadlock
+
+**Answer:** C. Each thread holds one lock and waits for the other; consistent lock ordering helps prevent this.
+
+### E2-Q45 — Redelivery and idempotency
+
+**Answer:** B. Offset commit and DB commit are separate unless deliberately coordinated. At-least-once processing can repeat; deduplicate within the business transaction.
+
+### E2-Q46 — Transactional outbox
+
+**Answer:** A. Store the business change and event intent in one DB transaction, then relay the event. Relay duplicates remain possible, so consumers are idempotent.
+
+### E2-Q47 — Atomic scheduler claim
+
+**Answer:** B. Separate read/remove/enqueue steps allow two schedulers to see the same due member. Use an atomic claim/transfer protocol and idempotent job IDs.
+
+### E2-Q48 — ACK crash window
+
+**Answer:** C. Processing may have succeeded while acknowledgement did not; redelivery is expected under at-least-once semantics.
+
+### E2-Q49 — Redis Streams reclaim
+
+**Answer:** B. XAUTOCLAIM transfers sufficiently idle pending entries to another consumer in the group.
+
+### E2-Q50 — Fencing token
+
+**Answer:** B. The protected resource rejects writes with an older fencing generation, even if a stale process resumes.
+
+### E3-Q44 — Cache-aside
+
+**Answer:** B. Application checks cache, reads source of truth on miss, then populates cache.
+
+### E3-Q45 — Request coalescing
+
+**Answer:** B. Concurrent misses for one key share a single in-flight load; others await the same result.
+
+### E3-Q46 — Write-through
+
+**Answer:** A. The write path updates cache and backing store together from the application's perspective; exact atomicity depends on implementation.
+
+### E3-Q47 — Durable invalidation
+
+**Answer:** B. A transactional outbox/change event survives process failure; versioning/ordering helps avoid stale refill races.
+
+### E3-Q48 — Strangler Fig
+
+**Answer:** A. Gradually route functionality from legacy to replacement while both coexist.
+
+### E3-Q49 — Case-study reasoning
+
+**Answer:** C. Treat the post as a lead; verify original sources and explain problem, constraints, evidence and trade-offs rather than asserting unverified internals.
+
 ## Optional GH-600
 
 ### GH-Q01 — Workflow artifacts

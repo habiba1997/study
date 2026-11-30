@@ -364,3 +364,66 @@ D. Require the original version or If-Match and reject the stale write
 
 **Your answer:** A / B / C / D  
 **Confidence:** Sure / Unsure / DK
+
+## Additional concurrency and database race-condition questions
+
+### 41. Two transactions read stock = 1. Both calculate stock - 1 and write the result without a version check or row lock. Which anomaly can occur?
+
+
+
+A. Dirty read  
+B. Lost update  
+C. Phantom read  
+D. Write skew
+
+**Your answer:** A / B / C / D  
+**Confidence:** Sure / Unsure / DK
+
+### 42. A transaction checks that a coupon has fewer than 100 redemptions, then inserts a redemption. Two requests can both pass the check at 99. What is the strongest direct protection?
+
+
+
+A. A Java synchronized block in each pod  
+B. A database constraint or atomic conditional update enforcing the limit  
+C. A longer HTTP timeout  
+D. Read the count twice without a transaction
+
+**Your answer:** A / B / C / D  
+**Confidence:** Sure / Unsure / DK
+
+### 43. A transaction reads two account rows and another transaction changes one row before the first transaction reads it again. The first transaction sees different committed values. What is this?
+
+
+
+A. Dirty write  
+B. Non-repeatable read  
+C. Lost response  
+D. Dead letter
+
+**Your answer:** A / B / C / D  
+**Confidence:** Sure / Unsure / DK
+
+### 44. A Java thread writes a non-volatile shared flag while another thread loops reading it. What guarantee is missing?
+
+
+
+A. A database transaction  
+B. A happens-before/visibility guarantee  
+C. A unique index  
+D. A distributed quorum
+
+**Your answer:** A / B / C / D  
+**Confidence:** Sure / Unsure / DK
+
+### 45. Two threads acquire locks A and B in opposite order and each waits for the other. Which condition describes the result?
+
+
+
+A. Livelock  
+B. Starvation  
+C. Deadlock  
+D. Cache stampede
+
+**Your answer:** A / B / C / D  
+**Confidence:** Sure / Unsure / DK
+

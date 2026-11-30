@@ -1,6 +1,6 @@
 # Coverage and assessment tracker
 
-Prepared 2026-11-24 from repository main commit 6403678b4db641d55a1d3f402c8b5452d470542d. The index has **52 numbered areas**, not 62. There are **127 core questions** and four optional GH-600 questions. Every indexed area has at least one question. This is breadth screening, not exhaustive assessment of every term in the index or every imported Notion page. Some questions span related areas; do not count a shared response as multiple independent pieces of evidence.
+Prepared 2026-11-24 from repository main commit 6403678b4db641d55a1d3f402c8b5452d470542d. The index has **52 numbered areas**, not 62. There are **144 core questions** and four optional GH-600 questions. Every indexed area has at least one question. This is breadth screening, not exhaustive assessment of every term in the index or every imported Notion page. Some questions span related areas; do not count a shared response as multiple independent pieces of evidence.
 
 All questions are available in the exam files; **no answers or new scores have been recorded**. Existing historical scores remain in ../../interview-progress.md. Being listed, taught, or sent does not mean assessed. Concepts named below may hint at answers; use this tracker after taking each exam.
 
@@ -208,3 +208,20 @@ All questions are available in the exam files; **no answers or new scores have b
 Report raw exam accuracy over submitted, scorable questions, with DK separately visible and contributing zero to that screening score. Exclude blanks and clarification holds from the denominator. Use separate counts for confidence. Completion questions with two blanks may earn 0, 0.5, or 1; accept equivalent wording. Do not convert short-answer recognition results into the existing 0–4 explanation/tradeoff rubric. Keep historical scores intact. Only use that rubric when an actual explanation is elicited, and only report sampled topic percentages after at least two independent scored answers under that rubric. No mastery claim from an MCQ pass.
 
 After marking: record exact submitted answer, confidence, misconception if any, correction, and next retest. Do not overwrite earlier attempts. A fresh delayed question is stronger evidence than repeating the identical item after seeing its answer. For the daily lesson queue, prioritize incorrect-sure and DK items, then other incorrect items and uncertain correct items; rotate domains. Ask before adding a newly discovered gap topic to the main gap-study collection. Updating this authorized assessment log does not require re-asking permission.
+| E1-Q41 | 42, 43 | Lost update | Available; unanswered |
+| E1-Q42 | 42, 43 | Coupon limit invariant and conditional update | Available; unanswered |
+| E1-Q43 | 42 | Non-repeatable read | Available; unanswered |
+| E1-Q44 | 07 | Java memory visibility | Available; unanswered |
+| E1-Q45 | 07, 42 | Deadlock | Available; unanswered |
+| E2-Q45 | 22, 24 | Duplicate message processing and idempotent consumer | Available; unanswered |
+| E2-Q46 | 24 | Transactional outbox and dual write | Available; unanswered |
+| E2-Q47 | 21, 27 | Redis delayed-job atomic claim | Available; unanswered |
+| E2-Q48 | 22, 24 | At-least-once delivery and ACK crash window | Available; unanswered |
+| E2-Q49 | 22, 27 | Redis Streams PEL and XAUTOCLAIM | Available; unanswered |
+| E2-Q50 | 21, 47 | Leader election and fencing token | Available; unanswered |
+| E3-Q44 | 15 | Cache-aside | Available; unanswered |
+| E3-Q45 | 15 | Request coalescing and cache stampede | Available; unanswered |
+| E3-Q46 | 15 | Write-through caching | Available; unanswered |
+| E3-Q47 | 15, 24 | Cache invalidation race and transactional outbox | Available; unanswered |
+| E3-Q48 | 21, 29 | Strangler Fig migration | Available; unanswered |
+| E3-Q49 | 21, 28, 37 | System-design case-study reasoning | Available; unanswered |

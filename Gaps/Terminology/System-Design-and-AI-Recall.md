@@ -111,3 +111,32 @@ Existing notes: [JWT parts](JWT-Parts.md), [retry and precision](Interview-Preci
 | Poison message | Job that repeatedly fails due to its data or deterministic processing error. | 22, 27 |
 | Fencing token | Monotonically increasing token that lets a resource reject stale lease holders. | 21, 27, 47 |
 | Atomic claim | Single indivisible operation that claims due work and prevents competing schedulers from claiming it simultaneously. | 21, 27 |
+
+
+## Concurrency, caching and microservices terminology
+
+| Term | Definition | Index areas |
+|---|---|---|
+| Lost update | Concurrent writes based on the same prior value overwrite one another. | 07, 42, 43 |
+| Dirty read / dirty write | Read uncommitted data / overwrite another uncommitted write. | 42, 43 |
+| Non-repeatable / phantom read | Same row changes between reads / predicate query returns a changed row set. | 42, 43 |
+| Write skew / read skew | Concurrent transactions jointly violate an invariant / observe values from inconsistent points in time. | 42, 43 |
+| TOCTOU | Time-of-check to time-of-use race between validating a condition and acting on it. | 21, 42 |
+| Data race | Conflicting unsynchronized memory accesses, at least one a write. | 07 |
+| Happens-before | Memory-model ordering relationship that establishes visibility and ordering guarantees. | 07 |
+| ABA problem | Compare-and-set sees the same value after an unnoticed A→B→A transition. | 07, 21 |
+| Deadlock / livelock / starvation | Circular waiting / repeated activity without progress / unfair denial of resources. | 07, 42 |
+| Request coalescing | Concurrent cache misses for one key share one in-flight load. | 15 |
+| Read-through / write-through | Cache loads on read miss / write path updates cache and backing store. | 15 |
+| Write-behind / write-around | Cache defers backing-store writes / write bypasses cache. | 15 |
+| Refresh-ahead | Refreshes hot entries before expiration. | 15 |
+| Cache penetration / avalanche | Repeated misses for absent keys / many expirations or cache failure causing a load surge. | 15, 21 |
+| Stale-while-revalidate | Serves bounded stale data while refreshing in background. | 15 |
+| Strangler Fig | Gradually replaces a legacy system by routing functionality to a new implementation. | 21, 29 |
+| API composition | Aggregates data from multiple service APIs at request time. | 21 |
+| Anti-corruption layer | Translates an external model so it does not contaminate a local domain model. | 21, 25 |
+| Cell-based architecture | Partitions workload into bounded failure domains to limit blast radius. | 21, 28 |
+| CQRS / event sourcing | Separate command and query models / persist state changes as an event history. | 21, 23, 24 |
+| Read-your-writes | A client sees its own committed update on a subsequent read. | 21, 42 |
+| Split brain | Multiple nodes act as authoritative leader at the same time. | 21, 47 |
+| Priority inversion | High-priority work waits on a resource held by lower-priority work. | 07 |

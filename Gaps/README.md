@@ -57,3 +57,10 @@ In live interviews (updated 2026-10-15): send batches of 2–3 discussion questi
 
 - [Redis as a queue and scheduler](Domains/Redis-Queue-and-Scheduler.md): requested in-depth learning topic covering Redis data structures, queue/scheduler architecture, Lists versus Streams versus Pub/Sub, sorted-set delayed jobs, consumer groups, ACK/reclaim, retries/DLQ, idempotency, persistence, failover, Spring Boot integration and hands-on progression.
 - [Redis queue terminology](Terminology/System-Design-and-AI-Recall.md#redis-queue-and-scheduler-terminology): short recall definitions. This is an explicitly requested learning gap; practical understanding remains to be assessed.
+
+## 2026-11-30 topics from supplied interview and system-design posts
+
+- [Concurrency and race conditions](Domains/Concurrency-and-Race-Conditions.md): database anomalies, business-logic races, JVM visibility/atomicity, distributed races, deadlocks/livelocks/starvation, and choosing the correct control. Added screening questions to Exams 1 and 2.
+- [Caching patterns A–Z](Domains/Caching-Patterns-A-to-Z.md): explicit large learning gap covering the seven supplied patterns, cache hierarchy, invalidation, stampedes, TTL/eviction, consistency and hands-on labs. Added assessment questions to Exam 3.
+- [Microservices and system-design patterns](Domains/Microservices-and-System-Design-Patterns.md): explicit large learning gap covering service boundaries, integration, resilience, data/consistency, operations and the ten supplied company case-study topics. The ten are case studies, not ten formal design patterns. Added assessment questions to Exams 2 and 3.
+- The three existing diagnostic exams now contain 144 core questions total. Added questions are available and unanswered; no scores or mastery statuses have been changed.
