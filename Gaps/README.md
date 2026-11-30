@@ -64,3 +64,7 @@ In live interviews (updated 2026-10-15): send batches of 2–3 discussion questi
 - [Caching patterns A–Z](Domains/Caching-Patterns-A-to-Z.md): explicit large learning gap covering the seven supplied patterns, cache hierarchy, invalidation, stampedes, TTL/eviction, consistency and hands-on labs. Added assessment questions to Exam 3.
 - [Microservices and system-design patterns](Domains/Microservices-and-System-Design-Patterns.md): explicit large learning gap covering service boundaries, integration, resilience, data/consistency, operations and the ten supplied company case-study topics. The ten are case studies, not ten formal design patterns. Added assessment questions to Exams 2 and 3.
 - The three existing diagnostic exams now contain 144 core questions total. Added questions are available and unanswered; no scores or mastery statuses have been changed.
+
+## 2026-11-30 cookie and token distinction
+
+- [Cookie, token, JWT and opaque session token](Terminology/JWT-Parts.md#2026-11-30-cookie-token-jwt-and-opaque-session-token): small requested gap; distinguish cookie transport from token format, and signature validation from a server-side session lookup. Extends the existing JWT note to avoid duplicate tracking.
