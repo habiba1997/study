@@ -91,3 +91,23 @@ Hide the definition, recall the term or give a one-sentence explanation, then gi
 | KV cache | Stores prior attention key/value representations to reduce repeated autoregressive inference computation. | 35 |
 
 Existing notes: [JWT parts](JWT-Parts.md), [retry and precision](Interview-Precision-and-Retry.md), [Java comparators](Java-Comparators-and-Complexity.md), [backend recall](Backend-Recall-2026-10-27.md), [Notion terms](../../notion-revision/terms-339fc75c.md).
+
+
+## Redis queue and scheduler terminology
+
+| Term | Definition | Index areas |
+|---|---|---|
+| Redis job queue | Application pattern that stores work in Redis and lets workers claim and process it. | 15, 21, 22, 27 |
+| Producer / consumer | Producer enqueues work; consumer or worker claims and executes it. | 22, 27 |
+| Delayed job | Work that becomes eligible at a specified future timestamp. | 27 |
+| Redis sorted set (ZSET) | Ordered collection of unique members scored numerically; useful for due-time indexes. | 15, 27 |
+| Redis Stream | Append-only message log supporting range reads and consumer groups. | 22, 27 |
+| Consumer group / PEL | Stream workers share entries; Pending Entries List tracks delivered but unacknowledged entries. | 22, 27 |
+| XACK / XAUTOCLAIM | Acknowledge processed stream entries / reclaim sufficiently idle pending entries. | 22, 27 |
+| Visibility timeout | Period after claim before an unacknowledged job can be reclaimed. | 22, 27 |
+| Dead-letter queue (DLQ) | Separate destination for jobs that exceed retry policy or cannot be processed. | 22, 27 |
+| Job idempotency | Ensures redelivery or retry does not repeat the business effect. | 09, 24, 27 |
+| Scheduler lag | Difference between intended run time and actual time a job becomes eligible or starts. | 27, 28 |
+| Poison message | Job that repeatedly fails due to its data or deterministic processing error. | 22, 27 |
+| Fencing token | Monotonically increasing token that lets a resource reject stale lease holders. | 21, 27, 47 |
+| Atomic claim | Single indivisible operation that claims due work and prevents competing schedulers from claiming it simultaneously. | 21, 27 |

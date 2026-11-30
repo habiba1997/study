@@ -100,6 +100,10 @@ The original 52 areas remain unchanged. Use the [front-page terminology tables](
 | 35 (also 06, 28) | All 15 AI engineering concepts: tokens, embeddings, attention, transformer, next-token prediction, temperature, context window, training, fine-tuning, RAG, vector search, hallucination, tool calling, gradient descent, quantization |
 
 
+## Supplemental topic — Redis queues and scheduling (2026-11-30)
+
+See [Redis as a queue and scheduler](Gaps/Domains/Redis-Queue-and-Scheduler.md) and the [Redis queue terminology bank](Gaps/Terminology/System-Design-and-AI-Recall.md#redis-queue-and-scheduler-terminology). Cross-reference existing areas 15 (caching), 21 (distributed systems), 22 (messaging), 24 (outbox/idempotency), 27 (batch/background jobs), and 28 (operations). This adds depth without renumbering the original 52 areas.
+
 ## 01 Java foundations and OOP
 
 Sources: J, N, P pp. 13–20, H, C.

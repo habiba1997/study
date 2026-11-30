@@ -96,6 +96,21 @@ Start with the [52-topic interview index](interview-topic-index.md), [gap histor
 | MCP | Model Context Protocol standardizes connections between AI hosts and external tools/resources. | 35 |
 | KV cache | Stores prior attention key/value representations to reduce repeated autoregressive inference computation. | 35 |
 
+### Redis queue and scheduler terminology
+
+
+| Redis job queue | Application pattern that stores work in Redis and lets workers claim and process it. | 15, 21, 22, 27 |
+| Delayed job / scheduler lag | Work eligible at a future timestamp / delay between intended and actual execution. | 27, 28 |
+| ZSET | Ordered Redis sorted set; score can represent a due timestamp. | 15, 27 |
+| Redis Streams / consumer group | Append-only log and shared worker group with pending-entry tracking. | 22, 27 |
+| PEL / XACK / XAUTOCLAIM | Pending Entries List, acknowledgement and reclaim of idle unacknowledged entries. | 22, 27 |
+| Visibility timeout | Period after claim before unacknowledged work may be reclaimed. | 22, 27 |
+| Dead-letter queue | Separate destination for jobs that exhaust retry policy. | 22, 27 |
+| Poison message | Job that repeatedly fails due to data or deterministic processing error. | 22, 27 |
+| Atomic claim | Indivisible due-job claim/transfer that prevents competing schedulers claiming the same occurrence. | 21, 27 |
+
+Detailed learning path: [Redis as a queue and scheduler](Gaps/Domains/Redis-Queue-and-Scheduler.md). This is an explicitly requested depth gap; understanding and hands-on implementation have not yet been assessed.
+
 ### Production case-study reading list
 
 - Shopify — Transactions and lock contention

@@ -52,3 +52,8 @@ In live interviews (updated 2026-10-15): send batches of 2–3 discussion questi
 - [Detailed domain notes](Domains/System-Design-and-AI-Concepts.md): mechanisms, trade-offs, interview scenarios and source limitations.
 - [Hands-on system design labs](Hands-On/System-Design-Labs.md): circuit breakers and WebSockets are priority practice; additional topics are unassessed until demonstrated.
 - [Original 52-topic index](../interview-topic-index.md) retained. Four LinkedIn posts still need readable sources. No new schedule or mastery scores are established.
+
+## 2026-11-30 Redis queue and scheduler gap
+
+- [Redis as a queue and scheduler](Domains/Redis-Queue-and-Scheduler.md): requested in-depth learning topic covering Redis data structures, queue/scheduler architecture, Lists versus Streams versus Pub/Sub, sorted-set delayed jobs, consumer groups, ACK/reclaim, retries/DLQ, idempotency, persistence, failover, Spring Boot integration and hands-on progression.
+- [Redis queue terminology](Terminology/System-Design-and-AI-Recall.md#redis-queue-and-scheduler-terminology): short recall definitions. This is an explicitly requested learning gap; practical understanding remains to be assessed.
