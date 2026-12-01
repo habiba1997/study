@@ -68,3 +68,7 @@ In live interviews (updated 2026-10-15): send batches of 2–3 discussion questi
 ## 2026-11-30 cookie and token distinction
 
 - [Cookie, token, JWT and opaque session token](Terminology/JWT-Parts.md#2026-11-30-cookie-token-jwt-and-opaque-session-token): small requested gap; distinguish cookie transport from token format, and signature validation from a server-side session lookup. Extends the existing JWT note to avoid duplicate tracking.
+
+## 2026-12-01 LangGraph and MCP terminology
+
+- [AI workflow terms](Terminology/System-Design-and-AI-Recall.md#langgraph-recommendation-workflow-terms--2026-12-01): fan-out, fan-in, reducer, MCP SDK and planning strategy. The [interview account](../Gapilytics-Interview-Story.md) records the recommendation flow and evidence limits.
