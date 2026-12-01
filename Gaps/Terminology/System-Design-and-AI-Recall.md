@@ -150,3 +150,11 @@ Existing notes: [JWT parts](JWT-Parts.md), [retry and precision](Interview-Preci
 - **Planning strategy:** Deterministic planning uses code to build known tool arguments. Model planning asks `learning.tool-planner` to choose arguments from discovered, allowed tool schemas. Both still require authorization, schema checks and grounded outputs.
 
 Recall: If three provider nodes each return one `WorkerResult`, what does the `runs` reducer contain before ranking? Why does the tool schema being discovered not automatically repair a stale deterministic request builder?
+
+## MCP tool calls — 2026-12-01
+
+- **`listTools`:** An MCP client asks a server which tools it currently exposes. The response contains tool names, descriptions and argument schemas. Listing is discovery; it does not execute a search.
+- **`callTool`:** An MCP client asks the server to run one named tool with an arguments object. The application must choose an allowed name and validate arguments first.
+- **Fan-out in this project:** LangGraph schedules one provider worker for each active provider. Each worker discovers and calls that provider's allowed tools. Fan-out concerns parallel provider work; `listTools` and `callTool` occur inside a worker.
+
+Recall: Does `listTools` return learning links? What extra information must be supplied to `callTool`?
