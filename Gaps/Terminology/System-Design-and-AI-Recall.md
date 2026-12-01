@@ -140,3 +140,13 @@ Existing notes: [JWT parts](JWT-Parts.md), [retry and precision](Interview-Preci
 | Read-your-writes | A client sees its own committed update on a subsequent read. | 21, 42 |
 | Split brain | Multiple nodes act as authoritative leader at the same time. | 21, 47 |
 | Priority inversion | High-priority work waits on a resource held by lower-priority work. | 07 |
+
+## LangGraph recommendation workflow terms — 2026-12-01
+
+- **Fan-out:** One starting task creates separate work items for each active provider. In Gapilytics, `Send('provider', {code})` schedules a provider-node run per configured provider, up to the graph concurrency limit.
+- **Fan-in / collect:** Wait for those provider runs and combine their outputs before ranking. A failed provider can contribute zero candidates while healthy providers still contribute results.
+- **Reducer:** A function that merges concurrent updates to one graph-state field. Here `runs` uses `(previous, incoming) => previous.concat(incoming)` so each provider's `WorkerResult[]` is added rather than overwriting another provider's result. It does not rank or validate resources.
+- **MCP SDK:** A library implementing Model Context Protocol. The Learning Service client calls `listTools` to read tool names/descriptions/input schemas and `callTool` to execute an allowed tool. Learning Resources MCP runs the server-side handlers. The SDK handles protocol messages; the application still chooses and validates arguments.
+- **Planning strategy:** Deterministic planning uses code to build known tool arguments. Model planning asks `learning.tool-planner` to choose arguments from discovered, allowed tool schemas. Both still require authorization, schema checks and grounded outputs.
+
+Recall: If three provider nodes each return one `WorkerResult`, what does the `runs` reducer contain before ranking? Why does the tool schema being discovered not automatically repair a stale deterministic request builder?
