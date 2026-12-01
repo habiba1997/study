@@ -81,3 +81,22 @@ MCQs should include these basics before harder variations. Explain new terms bef
 - WAL = Write-Ahead Log. Log records describing changes must be persisted before corresponding modified data pages are written to disk. Supports crash recovery; PostgreSQL physical replicas receive/replay WAL. Revisit expansion and mechanism every 2–3 study sessions, using fresh wording; no new reminder schedule.
 - Composition: delegate through a field, expose only chosen methods; replace implementations through a common contract. Inheritance: subtype must preserve parent behavioral contract, not merely implement method signatures. Public inherited methods cannot be hidden by reducing visibility; private methods and constructors are not inherited. Wanting all methods is not sufficient justification for inheritance.
 - Pattern-specific practice matrix: ../../interview-prep/priority-knowledge-gaps-2026-11-04.md.
+
+## December 1: LEFT JOIN filters in ON versus WHERE
+Newly identified gap: Habiba expected a customer with no paid orders to disappear when the paid-order condition was in ON. Retest with a fresh example after teaching.
+
+A LEFT JOIN preserves every row from the left table. Its ON conditions determine which right-table rows match. If none match, the right-table columns are NULL. A WHERE condition is applied to the joined result and may remove those unmatched rows.
+
+Example: Sara has only an unpaid order.
+
+```sql
+SELECT c.name, o.id
+FROM customers c
+LEFT JOIN orders o
+  ON o.customer_id = c.id
+ AND o.status = 'PAID';
+```
+
+Sara appears once with o.id = NULL. Moving o.status = 'PAID' from ON to WHERE removes Sara, because NULL = 'PAID' is not true. A customer with several paid orders appears once per matching order; LEFT JOIN does not guarantee one output row per customer.
+
+Recall question: How do you return every customer together with only their paid orders, including customers with none? Answer: Put o.status = 'PAID' in ON and use LEFT JOIN. Why: it limits matches while preserving unmatched customers.
