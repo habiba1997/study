@@ -158,3 +158,9 @@ Recall: If three provider nodes each return one `WorkerResult`, what does the `r
 - **Fan-out in this project:** LangGraph schedules one provider worker for each active provider. Each worker discovers and calls that provider's allowed tools. Fan-out concerns parallel provider work; `listTools` and `callTool` occur inside a worker.
 
 Recall: Does `listTools` return learning links? What extra information must be supplied to `callTool`?
+
+## Test harness — 2026-12-01
+
+A **test harness** is a program that sets up the system under test, supplies controlled inputs, runs it, and records outputs. In the Learning comparison, the harness starts an isolated application instance, submits the same search requests under deterministic and model-planned strategies, bypasses saved recommendations, and records results. It is not a user-facing feature or an MCP tool.
+
+Recall: Who chooses the comparison strategy in the local experiment: the employee's UI request, LangGraph, or the test harness?
