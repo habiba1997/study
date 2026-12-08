@@ -142,3 +142,5 @@ Client-specific reference files, resumes, and unrelated practice exercises remai
 ## Exam question banks
 
 - [Valeo/Babelio exam questions and concise answers](Interview-Exams/Valeo-Babelio-2026-11-13.md) — 26 distinct prompts from the screenshots and recalled deque question. [Follow-up practice gaps](Gaps/Domains/Valeo-Exam-Follow-Up-2026-11-13.md).
+
+- [Senior Java interview question bank](Interview-Exams/Accenture-Senior-Java-2026-12-08.md) — 35 unanswered prompts from supplied screenshots, with short answer checks; mix into future exams without changing the diagnostic's historical results.
