@@ -1711,3 +1711,7 @@ Names below were found in the source text or code. Links point to the first occu
 - Grouped conceptual duplicates in the main index; retained legacy spellings, comparisons, and source locations for recall and lookup.
 - A subsequent terminology audit added 125 explicit API, configuration, acronym, and syntax entries with source locations; source-heading counts alone were not treated as proof of term-level completeness.
 - This is an inventory of the supplied material, not a claim that it contains every possible Java interview topic or that all source explanations have been fact-checked.
+
+## Frontend learning path · January 2027
+
+[Backend-focused full-stack preparation](Frontend/README.md) · [Weekly plan](Frontend/Weekly-Study-Plan.md) · [Topic coverage](Frontend/Coverage-Matrix.md) · [Original Angular and React revision](Angular-React-Interview-Plan.md). Frontend exams remain deferred.
