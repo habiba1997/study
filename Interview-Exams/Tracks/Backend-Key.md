@@ -1,0 +1,334 @@
+# Backend checks • open after responding
+
+Preserve item IDs. For imported questions use the exact ID in the linked source. Read the explanation before grading. Check applied evidence independently of multiple choice.
+
+- [Original key for E1 to E3](../Diagnostic-2026-11-24/Answer-Key.md)
+- [December bank checks](../Accenture-Senior-Java-2026-12-08.md)
+- [Valeo checks](../Valeo-Babelio-2026-11-13.md)
+- [Java language changes](https://docs.oracle.com/en/java/javase/25/language/java-language-changes.html)
+- [Playwright assertions](https://playwright.dev/docs/test-assertions)
+- [DeepEval faithfulness](https://deepeval.com/docs/metrics-faithfulness), [answer relevancy](https://deepeval.com/docs/metrics-answer-relevancy), [contextual recall](https://deepeval.com/docs/metrics-contextual-recall)
+
+- **B01-01** OOP — A. Interface for contract, abstract class for shared construction
+- **B01-02** Visibility — B. public Integer read()
+- **B01-03** String pool — C. a != b and a.equals(b)
+- **B01-04** Immutability — B. x
+- **B01-05** StringBuffer — C. Synchronized individual operations
+- **B01-06** Record — A. The change is visible via names()
+- **B01-07** HashMap — A. Check key equality within the bucket
+- **B01-08** Tree bins — C. Resize because capacity is below 64
+- **B01-09** Mutable key — A. Lookup can miss the stored entry
+- **B01-10** Resources — B. Body exception with close suppressed
+- **B01-11** Volatile — B. Read-modify-write is not atomic
+- **B01-12** JWT — B. Payload, earliest acceptance time
+- **B01-13** Spring DI — A. Qualifier on that parameter
+- **B01-14** N+1 — B. 31
+- **B01-15** SQL — C. B-tree on tenant_id, created_at DESC, id DESC
+- **B01-16** JVM — A. Heap dump
+- **B01-17** Workers — A. Linear scan
+- **B01-18** Comparator — A. Overflow can reverse ordering. Use Integer.compare
+- **B01-19** Palindrome — B. O(1) using two indices
+- **B01-20** Daily temperatures — B. Indices of unresolved days
+- **B01-21** Worker selection — Filter eligible workers, compare safely by cost then email, return Optional, document invalid input and show O(n). Repeat with a loop and a stream.
+- **B01-22** Monotonic stack — Expect [1,1,4,2,1,1,0,0]. Pop strictly cooler indices in a loop. Each index enters and leaves once.
+- **B01-23** Palindrome — Skip non-alphanumerics at both ends, compare normalized characters, move both indices. Explain O(n) time and constant extra space.
+- **B02-01** Java 8 — A. Lambdas, streams and default interface methods
+- **B02-02** Java 9 — B. JPMS
+- **B02-03** Java 10 — C. Infers a static type at compile time
+- **B02-04** Java 11 — B. " ".isBlank()
+- **B02-05** Java 11 lambda — C. (var x, var y)
+- **B02-06** Java 14 — C. Switch expressions
+- **B02-07** Java 15 — A. Text blocks
+- **B02-08** Java 16 — A. Records and pattern matching for instanceof
+- **B02-09** Java 17 — B. Restricts permitted direct subtypes
+- **B02-10** Java 21 — C. Record patterns and pattern matching for switch
+- **B02-11** Virtual threads — B. Many independent blocking I/O waits
+- **B02-12** Java 25 — A. Compact source files and instance main methods
+- **B02-13** Compatibility — A. javac --release 8
+- **B02-14** SAM — A. One abstract operation plus default methods
+- **B02-15** Target typing — A. A lambda needs a target functional interface
+- **B02-16** Predicate — A. Predicate<Worker>
+- **B02-17** Function — B. Function<Worker,String>
+- **B02-18** Supplier — B. Supplier<Worker>
+- **B02-19** Consumer — B. Consumer<Worker>
+- **B02-20** Capture — A. Compilation fails because n is not effectively final
+- **B02-21** Capture depth — A. Yes, the reference is stable
+- **B02-22** Method reference — B. String::length
+- **B02-23** Composition — B. 11
+- **B02-24** Checked exceptions — A. No, handle it or choose a compatible throwing interface
+- **B02-25** Lazy execution — A. 2
+- **B02-26** flatMap — A. flatMap(t -> t.members().stream())
+- **B02-27** Reduction — C. 1
+- **B02-28** Collectors — C. IllegalStateException
+- **B02-29** Stream reuse — A. Obtain a fresh stream
+- **B02-30** Parallel streams — C. Use a suitable collector
+- **B02-31** Java 16 APIs — B. An unmodifiable result
+- **B02-32** Migration — Check build toolchains, removed APIs, reflective access, dependency support, integration tests, representative performance and rollback. Separate Spring Jakarta changes from JDK changes.
+- **B02-33** Lambda debugging — Show non-associativity, explain partitioning, use an associative summary or preserve sequential order.
+- **B02-34** Streams — Flatten trade-worker pairs, merge minima safely, test duplicates and empty input. Explain time in memberships and memory in unique trades.
+- **B03-01** Playwright basics — C. Drive a browser and verify user-visible behavior
+- **B03-02** Isolation — A. Browser context
+- **B03-03** Locators — A. Scope a role-based locator to the intended dialog
+- **B03-04** Auto-wait — A. A durable outcome such as a saved record after reload
+- **B03-05** Async failure — B. It rechecks the observable condition
+- **B03-06** Network — C. Before triggering the click
+- **B03-07** Mocks — C. Real backend integration
+- **B03-08** Debugging — C. Playwright trace
+- **B03-09** Data setup — A. Distinct per-test fixture data and cleanup
+- **B03-10** DeepEval basics — C. Evaluating LLM application outputs against explicit criteria
+- **B03-11** Test case — B. The application response being evaluated
+- **B03-12** Reference — B. A reference answer when required by a metric
+- **B03-13** Retrieval — C. Passages actually retrieved for the case
+- **B03-14** Relevancy — C. Answer relevancy
+- **B03-15** Faithfulness — A. Faithfulness
+- **B03-16** Contextual recall — B. Contextual recall
+- **B03-17** Correctness — C. Factual correctness against current policy
+- **B03-18** Thresholds — B. Calibrate on reviewed acceptable and failing cases
+- **B03-19** Judge variance — A. Record judge configuration, repeat and review disagreements
+- **B03-20** Regression — C. Same versioned cases and metric settings
+- **B03-21** MCP — A. Call the selected tool with validated arguments
+- **B03-22** LangGraph — C. A state reducer
+- **B03-23** Workflow — C. Conditional routing
+- **B03-24** Failure handling — A. Bounded timeout, preserve successful results and identify missing coverage
+- **B03-25** Evaluation design — C. Deterministic assertion on recorded calls
+- **B03-26** Playwright — Seed synthetic data, coordinate contenders, assert one booking and one conflict, verify persisted outcome, clean up and retain a failure trace. Mark execution pending until run.
+- **B03-27** DeepEval — Record input, output, retrieval context, reference and reasons. Compare faithfulness, answer relevancy and contextual recall with human labels. Record variance and actual runs separately.
+- **B03-28** MCP and LangGraph — Show schema checks, parallel branches, bounded retries, deterministic deduplication, partial results and a reproducible harness.
+- **B04-01** Spring proxy — C. Self-invocation bypasses the proxy
+- **B04-02** Rollback — C. Commit
+- **B04-03** Flush — B. Pending SQL was synchronized but the transaction may still roll back
+- **B04-04** Isolation — B. Non-repeatable read
+- **B04-05** Optimistic locking — A. Version predicate and affected row count
+- **B04-06** Inventory — A. Conditional UPDATE with stock > 0 and checked row count
+- **B04-07** Plan evidence — A. Execution with actual measurements
+- **B04-08** Keyset — B. Compare the ordered pair (timestamp,id) with a unique tie breaker
+- **B04-09** Kafka — B. Duplicate delivery
+- **B04-10** RabbitMQ — B. Consumer business processing
+- **B04-11** Idempotency — A. Reject conflicting reuse after checking the stored request fingerprint
+- **B04-12** Retries — B. Bounded exponential backoff with jitter
+- **B04-13** Saga — A. A compensating business action
+- **B04-14** CQRS — C. Command Query Responsibility Segregation
+- **B04-15** CAP — C. Linearizable consistency versus availability for every request to a non-failing node
+- **B04-16** Bulkhead — C. Separate bounded execution pools
+- **B04-17** Circuit breaker — C. Limited probes to assess recovery
+- **B04-18** Design patterns — C. Adapter
+- **B04-19** Observability — B. Traces for the slow tail grouped by dependency
+- **B04-20** Database lab — Compare estimates, actual rows, scan kind, buffers and timings with representative statistics. Explain why a sequential scan can win.
+- **B04-21** JVM lab — Compare post-GC live set, allocation rate and retained paths to roots. Require observations before declaring a leak.
+- **B04-22** Messaging lab — Use a durable unique event ID in the same transaction as the mutation, ACK after commit, simulate both crash windows and assert one effect.
+- **E1-Q01** See original Answer-Key.md → E1-Q01
+- **E1-Q02** See original Answer-Key.md → E1-Q02
+- **E1-Q03** See original Answer-Key.md → E1-Q03
+- **E1-Q04** See original Answer-Key.md → E1-Q04
+- **E1-Q05** See original Answer-Key.md → E1-Q05
+- **E1-Q06** See original Answer-Key.md → E1-Q06
+- **E1-Q07** See original Answer-Key.md → E1-Q07
+- **E1-Q08** See original Answer-Key.md → E1-Q08
+- **E1-Q09** See original Answer-Key.md → E1-Q09
+- **E1-Q10** See original Answer-Key.md → E1-Q10
+- **E1-Q11** See original Answer-Key.md → E1-Q11
+- **E1-Q12** See original Answer-Key.md → E1-Q12
+- **E1-Q13** See original Answer-Key.md → E1-Q13
+- **E1-Q14** See original Answer-Key.md → E1-Q14
+- **E1-Q15** See original Answer-Key.md → E1-Q15
+- **E1-Q16** See original Answer-Key.md → E1-Q16
+- **E1-Q17** See original Answer-Key.md → E1-Q17
+- **E1-Q18** See original Answer-Key.md → E1-Q18
+- **E1-Q19** See original Answer-Key.md → E1-Q19
+- **E1-Q20** See original Answer-Key.md → E1-Q20
+- **E1-Q21** See original Answer-Key.md → E1-Q21
+- **E1-Q22** See original Answer-Key.md → E1-Q22
+- **E1-Q23** See original Answer-Key.md → E1-Q23
+- **E1-Q24** See original Answer-Key.md → E1-Q24
+- **E1-Q25** See original Answer-Key.md → E1-Q25
+- **E1-Q26** See original Answer-Key.md → E1-Q26
+- **E1-Q27** See original Answer-Key.md → E1-Q27
+- **E1-Q28** See original Answer-Key.md → E1-Q28
+- **E1-Q29** See original Answer-Key.md → E1-Q29
+- **E1-Q30** See original Answer-Key.md → E1-Q30
+- **E1-Q31** See original Answer-Key.md → E1-Q31
+- **E1-Q32** See original Answer-Key.md → E1-Q32
+- **E1-Q33** See original Answer-Key.md → E1-Q33
+- **E1-Q34** See original Answer-Key.md → E1-Q34
+- **E1-Q35** See original Answer-Key.md → E1-Q35
+- **E1-Q36** See original Answer-Key.md → E1-Q36
+- **E1-Q37** See original Answer-Key.md → E1-Q37
+- **E1-Q38** See original Answer-Key.md → E1-Q38
+- **E1-Q39** See original Answer-Key.md → E1-Q39
+- **E1-Q40** See original Answer-Key.md → E1-Q40
+- **E1-Q41** See original Answer-Key.md → E1-Q41
+- **E1-Q42** See original Answer-Key.md → E1-Q42
+- **E1-Q43** See original Answer-Key.md → E1-Q43
+- **E1-Q44** See original Answer-Key.md → E1-Q44
+- **E1-Q45** See original Answer-Key.md → E1-Q45
+- **E2-Q01** See original Answer-Key.md → E2-Q01
+- **E2-Q02** See original Answer-Key.md → E2-Q02
+- **E2-Q03** See original Answer-Key.md → E2-Q03
+- **E2-Q04** See original Answer-Key.md → E2-Q04
+- **E2-Q05** See original Answer-Key.md → E2-Q05
+- **E2-Q06** See original Answer-Key.md → E2-Q06
+- **E2-Q07** See original Answer-Key.md → E2-Q07
+- **E2-Q08** See original Answer-Key.md → E2-Q08
+- **E2-Q09** See original Answer-Key.md → E2-Q09
+- **E2-Q10** See original Answer-Key.md → E2-Q10
+- **E2-Q11** See original Answer-Key.md → E2-Q11
+- **E2-Q12** See original Answer-Key.md → E2-Q12
+- **E2-Q13** See original Answer-Key.md → E2-Q13
+- **E2-Q14** See original Answer-Key.md → E2-Q14
+- **E2-Q15** See original Answer-Key.md → E2-Q15
+- **E2-Q16** See original Answer-Key.md → E2-Q16
+- **E2-Q17** See original Answer-Key.md → E2-Q17
+- **E2-Q18** See original Answer-Key.md → E2-Q18
+- **E2-Q19** See original Answer-Key.md → E2-Q19
+- **E2-Q20** See original Answer-Key.md → E2-Q20
+- **E2-Q21** See original Answer-Key.md → E2-Q21
+- **E2-Q22** See original Answer-Key.md → E2-Q22
+- **E2-Q23** See original Answer-Key.md → E2-Q23
+- **E2-Q24** See original Answer-Key.md → E2-Q24
+- **E2-Q25** See original Answer-Key.md → E2-Q25
+- **E2-Q26** See original Answer-Key.md → E2-Q26
+- **E2-Q27** See original Answer-Key.md → E2-Q27
+- **E2-Q28** See original Answer-Key.md → E2-Q28
+- **E2-Q29** See original Answer-Key.md → E2-Q29
+- **E2-Q30** See original Answer-Key.md → E2-Q30
+- **E2-Q31** See original Answer-Key.md → E2-Q31
+- **E2-Q32** See original Answer-Key.md → E2-Q32
+- **E2-Q33** See original Answer-Key.md → E2-Q33
+- **E2-Q34** See original Answer-Key.md → E2-Q34
+- **E2-Q35** See original Answer-Key.md → E2-Q35
+- **E2-Q36** See original Answer-Key.md → E2-Q36
+- **E2-Q37** See original Answer-Key.md → E2-Q37
+- **E2-Q38** See original Answer-Key.md → E2-Q38
+- **E2-Q39** See original Answer-Key.md → E2-Q39
+- **E2-Q40** See original Answer-Key.md → E2-Q40
+- **E2-Q41** See original Answer-Key.md → E2-Q41
+- **E2-Q42** See original Answer-Key.md → E2-Q42
+- **E2-Q43** See original Answer-Key.md → E2-Q43
+- **E2-Q44** See original Answer-Key.md → E2-Q44
+- **E2-Q45** See original Answer-Key.md → E2-Q45
+- **E2-Q46** See original Answer-Key.md → E2-Q46
+- **E2-Q47** See original Answer-Key.md → E2-Q47
+- **E2-Q48** See original Answer-Key.md → E2-Q48
+- **E2-Q49** See original Answer-Key.md → E2-Q49
+- **E2-Q50** See original Answer-Key.md → E2-Q50
+- **E3-Q01** See original Answer-Key.md → E3-Q01
+- **E3-Q02** See original Answer-Key.md → E3-Q02
+- **E3-Q03** See original Answer-Key.md → E3-Q03
+- **E3-Q04** See original Answer-Key.md → E3-Q04
+- **E3-Q05** See original Answer-Key.md → E3-Q05
+- **E3-Q06** See original Answer-Key.md → E3-Q06
+- **E3-Q07** See original Answer-Key.md → E3-Q07
+- **E3-Q08** See original Answer-Key.md → E3-Q08
+- **E3-Q09** See original Answer-Key.md → E3-Q09
+- **E3-Q10** See original Answer-Key.md → E3-Q10
+- **E3-Q11** See original Answer-Key.md → E3-Q11
+- **E3-Q12** See original Answer-Key.md → E3-Q12
+- **E3-Q13** See original Answer-Key.md → E3-Q13
+- **E3-Q14** See original Answer-Key.md → E3-Q14
+- **E3-Q15** See original Answer-Key.md → E3-Q15
+- **E3-Q16** See original Answer-Key.md → E3-Q16
+- **E3-Q17** See original Answer-Key.md → E3-Q17
+- **E3-Q18** See original Answer-Key.md → E3-Q18
+- **E3-Q19** See original Answer-Key.md → E3-Q19
+- **E3-Q32** See original Answer-Key.md → E3-Q32
+- **E3-Q33** See original Answer-Key.md → E3-Q33
+- **E3-Q34** See original Answer-Key.md → E3-Q34
+- **E3-Q35** See original Answer-Key.md → E3-Q35
+- **E3-Q36** See original Answer-Key.md → E3-Q36
+- **E3-Q37** See original Answer-Key.md → E3-Q37
+- **E3-Q38** See original Answer-Key.md → E3-Q38
+- **E3-Q39** See original Answer-Key.md → E3-Q39
+- **E3-Q40** See original Answer-Key.md → E3-Q40
+- **E3-Q41** See original Answer-Key.md → E3-Q41
+- **E3-Q42** See original Answer-Key.md → E3-Q42
+- **E3-Q43** See original Answer-Key.md → E3-Q43
+- **E3-Q44** See original Answer-Key.md → E3-Q44
+- **E3-Q45** See original Answer-Key.md → E3-Q45
+- **E3-Q46** See original Answer-Key.md → E3-Q46
+- **E3-Q47** See original Answer-Key.md → E3-Q47
+- **E3-Q48** See original Answer-Key.md → E3-Q48
+- **E3-Q49** See original Answer-Key.md → E3-Q49
+- **E4-Q1** Maven • C — install follows verify. A plugin goal is an individual task.
+- **E4-Q2** Mockito • A — An exact count fails on both too few and too many calls.
+- **E4-Q3** Coverage • C — Executing a line need not exercise every decision outcome.
+- **E4-Q4** Java 8 mutability • C — final fixes the reference, not the contents.
+- **E4-Q5** Stream laziness • A — Creating an intermediate stage does not traverse the source.
+- **E4-Q6** Two pointers • C — Even the largest remaining partner is too small for the current minimum.
+- **E4-Q7** Comparator • C — Zero comparison means the same sorted-set key. Add a unique tie breaker.
+- **E4-Q8** LEFT JOIN • A — Filtering the nullable side in WHERE removes unmatched rows.
+- **E4-Q9** JPA projections • B — A constructor projection can fetch just the requested values.
+- **E4-Q10** JVM retention • C — Retention paths describe why reachable objects cannot be reclaimed.
+- **E4-Q11** Playwright • A — A web-first assertion rechecks until success or timeout.
+- **E4-Q12** Test harness • B — Control inputs and cache state so the strategy is the variable.
+- **E5-Q1** Redis ZSET • C — Sorted scores order jobs by their due time.
+- **E5-Q2** Atomic claim • A — A single atomic operation closes the read-then-act race. Execution still needs idempotency.
+- **E5-Q3** PEL • A — The group tracks pending delivery until acknowledgement or other cleanup.
+- **E5-Q4** XAUTOCLAIM • A — Claim idle pending work. Acknowledge after processing.
+- **E5-Q5** Scheduler lag • B — Subtract due time from actual start.
+- **E5-Q6** Fencing • A — The protected resource must enforce token order.
+- **E5-Q7** Write skew • A — The writes are disjoint but jointly break an invariant.
+- **E5-Q8** Cache stampede • B — One request loads while others share its result.
+- **E5-Q9** Cache penetration • A — Briefly cache misses and handle later creations.
+- **E5-Q10** Outbox • C — A relay can retry publication. Consumers still handle duplicates.
+- **E5-Q11** Backpressure • C — A bulkhead isolates resources. Backpressure controls input rate.
+- **E5-Q12** WAL and replicas • A — An asynchronous replica may not have replayed the commit.
+- **E6-Q7** Cookie terminology • B — A cookie can carry an opaque token or a JWT.
+- **E6-Q8** MCP discovery • A — Discovery describes capabilities. Invocation requires a name and arguments.
+- **E6-Q9** LangGraph fan-out • A — Workers can run independently before results are combined.
+- **E6-Q10** RAG • A — Generation cannot reliably use context that never arrives.
+- **E6-Q11** Quantization • A — Precision reduction can save memory at an accuracy cost.
+- **E6-Q12** Production evidence • B — Separate personal contribution, test evidence and deployment status.
+- **ACC-B1** December bank → short answer checks for B1
+- **ACC-B2** December bank → short answer checks for B2
+- **ACC-B3** December bank → short answer checks for B3
+- **ACC-B4** December bank → short answer checks for B4
+- **ACC-B5** December bank → short answer checks for B5
+- **ACC-T1** December bank → short answer checks for T1
+- **ACC-T2** December bank → short answer checks for T2
+- **ACC-J1** December bank → short answer checks for J1
+- **ACC-J2** December bank → short answer checks for J2
+- **ACC-J3** December bank → short answer checks for J3
+- **ACC-J4** December bank → short answer checks for J4
+- **ACC-J5** December bank → short answer checks for J5
+- **ACC-J6** December bank → short answer checks for J6
+- **ACC-J7** December bank → short answer checks for J7
+- **ACC-J8** December bank → short answer checks for J8
+- **ACC-J9** December bank → short answer checks for J9
+- **ACC-J10** December bank → short answer checks for J10
+- **ACC-J11** December bank → short answer checks for J11
+- **ACC-C1** December bank → short answer checks for C1
+- **ACC-C2** December bank → short answer checks for C2
+- **ACC-C3** December bank → short answer checks for C3
+- **ACC-C4** December bank → short answer checks for C4
+- **ACC-S1** December bank → short answer checks for S1
+- **ACC-S2** December bank → short answer checks for S2
+- **ACC-S3** December bank → short answer checks for S3
+- **ACC-S4** December bank → short answer checks for S4
+- **ACC-S5** December bank → short answer checks for S5
+- **ACC-S6** December bank → short answer checks for S6
+- **ACC-S7** December bank → short answer checks for S7
+- **ACC-H1** December bank → short answer checks for H1
+- **ACC-H2** December bank → short answer checks for H2
+- **ACC-P1** December bank → short answer checks for P1
+- **ACC-P2** December bank → short answer checks for P2
+- **ACC-P3** December bank → short answer checks for P3
+- **ACC-D1** December bank → short answer checks for D1
+- **VAL-1** Valeo bank → 1
+- **VAL-2** Valeo bank → 2
+- **VAL-3** Valeo bank → 3
+- **VAL-4** Valeo bank → 4
+- **VAL-5** Valeo bank → 5
+- **VAL-6** D B E A C. Visit left, node, right.
+- **VAL-7** Valeo bank → 7
+- **VAL-8** Valeo bank → 8
+- **VAL-9** With [1,2] and target 2, mid stays 0. Recurse on [mid+1, high].
+- **VAL-10** Valeo bank → 10
+- **VAL-11** Valeo bank → 11
+- **VAL-12** A document is a different data model. Schema validation, transactions and horizontal scaling can exist in both.
+- **VAL-13** Left join earlier contacts in ON, exclude matching creator contacts at any time using NOT EXISTS, group by invoice and name and count non-null matched contacts.
+- **VAL-14** Server exposes resources, client requests representations. Cache rules control freshness and revalidation.
+- **VAL-15** GET /orders and GET /orders/{id}. Model cancellation as PUT /orders/{id}/cancellation with stable idempotent semantics or explain an equivalent design.
+- **VAL-16** Valeo bank → 16
+- **VAL-17** Wrap and delegate under the same interface. Adapter changes the interface.
+- **VAL-18** Elastic capacity and managed services versus variable cost and provider coupling.
+- **VAL-24** Valeo bank → 24
