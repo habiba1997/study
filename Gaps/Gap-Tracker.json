@@ -1,0 +1,4377 @@
+{
+  "topics": [
+    {
+      "id": "KG-001",
+      "title": "Interfaces and shared constructor state",
+      "category": "Core Java",
+      "subcategory": "Abstraction choice",
+      "subtopics": [
+        "Abstraction choice",
+        "Explain each independently and justify shared state"
+      ],
+      "description": "Explain each independently and justify shared state",
+      "knowledge": [
+        50,
+        80
+      ],
+      "confidence": "Sure",
+      "priority": "P0",
+      "severity": "maintain",
+      "evidence": "Recognized both intended choices",
+      "question_ids": [
+        "B01-01"
+      ],
+      "sources": [
+        "Gaps/B01-2026-12-17.md"
+      ],
+      "identified": "2026-12-17",
+      "last_assessed": "2026-12-17",
+      "minutes": 20,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 1,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "evidence": "Recognized both intended choices",
+          "result": "correct",
+          "question": "B01-01",
+          "confidence": "Sure"
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-002",
+      "title": "Access modifiers and covariant overrides",
+      "category": "Core Java",
+      "subcategory": "Overriding",
+      "subtopics": [
+        "Overriding",
+        "Write legal and illegal examples across packages, include checked exceptions"
+      ],
+      "description": "Write legal and illegal examples across packages, include checked exceptions",
+      "knowledge": [
+        45,
+        75
+      ],
+      "confidence": "Sure",
+      "priority": "P0",
+      "severity": "small recall",
+      "evidence": "Chose legal override, reports forgetting access direction",
+      "question_ids": [
+        "B01-02"
+      ],
+      "sources": [
+        "Gaps/B01-2026-12-17.md"
+      ],
+      "identified": "2026-12-17",
+      "last_assessed": "2026-12-17",
+      "minutes": 35,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 1,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "evidence": "Chose legal override, reports forgetting access direction",
+          "result": "correct",
+          "question": "B01-02",
+          "confidence": "Sure"
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-003",
+      "title": "String pools and object identity",
+      "category": "Core Java",
+      "subcategory": "String identity",
+      "subtopics": [
+        "String identity",
+        "Compare literal, new, runtime concatenation and intern with both equality operations"
+      ],
+      "description": "Compare literal, new, runtime concatenation and intern with both equality operations",
+      "knowledge": [
+        0,
+        30
+      ],
+      "confidence": "Unsure",
+      "priority": "P0",
+      "severity": "big",
+      "evidence": "Predicted shared identity after explicit allocation",
+      "question_ids": [
+        "B01-03"
+      ],
+      "sources": [
+        "Gaps/B01-2026-12-17.md"
+      ],
+      "identified": "2026-12-17",
+      "last_assessed": "2026-12-17",
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 1,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "evidence": "Predicted shared identity after explicit allocation",
+          "result": "incorrect",
+          "question": "B01-03",
+          "confidence": "Unsure"
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-004",
+      "title": "String immutability and discarded results",
+      "category": "Core Java",
+      "subcategory": "String immutability",
+      "subtopics": [
+        "String immutability",
+        "Explain discarded result and reassignment"
+      ],
+      "description": "Explain discarded result and reassignment",
+      "knowledge": [
+        50,
+        80
+      ],
+      "confidence": "Sure",
+      "priority": "P0",
+      "severity": "maintain",
+      "evidence": "Predicted unchanged output",
+      "question_ids": [
+        "B01-04"
+      ],
+      "sources": [
+        "Gaps/B01-2026-12-17.md"
+      ],
+      "identified": "2026-12-17",
+      "last_assessed": "2026-12-17",
+      "minutes": 10,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 1,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "evidence": "Predicted unchanged output",
+          "result": "correct",
+          "question": "B01-04",
+          "confidence": "Sure"
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-005",
+      "title": "StringBuffer locks and compound operations",
+      "category": "Core Java",
+      "subcategory": "Buffer operations",
+      "subtopics": [
+        "Buffer operations",
+        "Identify lock, compound boundary, source mutation risks and contention"
+      ],
+      "description": "Identify lock, compound boundary, source mutation risks and contention",
+      "knowledge": [
+        45,
+        75
+      ],
+      "confidence": "Sure",
+      "priority": "P0",
+      "severity": "big depth gap",
+      "evidence": "Recognizes synchronized calls. Reports missing internals",
+      "question_ids": [
+        "B01-05"
+      ],
+      "sources": [
+        "Gaps/B01-2026-12-17.md",
+        "Gaps/Domains/Concurrency-and-Race-Conditions.md"
+      ],
+      "identified": "2026-12-17",
+      "last_assessed": "2026-12-17",
+      "minutes": 90,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 1,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "evidence": "Recognizes synchronized calls. Reports missing internals",
+          "result": "correct",
+          "question": "B01-05",
+          "confidence": "Sure"
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-006",
+      "title": "Record aliasing and defensive copies",
+      "category": "Core Java",
+      "subcategory": "Record aliasing",
+      "subtopics": [
+        "Record aliasing",
+        "Protect the collection and explain mutable elements"
+      ],
+      "description": "Protect the collection and explain mutable elements",
+      "knowledge": [
+        50,
+        80
+      ],
+      "confidence": "Sure",
+      "priority": "P0",
+      "severity": "maintain",
+      "evidence": "Predicted visible mutation",
+      "question_ids": [
+        "B01-06"
+      ],
+      "sources": [
+        "Gaps/B01-2026-12-17.md",
+        "Gaps/Domains/Java-Records-and-JPA-Projections.md"
+      ],
+      "identified": "2026-10-25",
+      "last_assessed": "2026-12-17",
+      "minutes": 25,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 1,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "evidence": "Predicted visible mutation",
+          "result": "correct",
+          "question": "B01-06",
+          "confidence": "Sure"
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-007",
+      "title": "HashMap key equality under collisions",
+      "category": "Core Java",
+      "subcategory": "Hash collisions",
+      "subtopics": [
+        "Hash collisions",
+        "Separate bucket selection from key equality. Test unequal keys with a constant hash"
+      ],
+      "description": "Separate bucket selection from key equality. Test unequal keys with a constant hash",
+      "knowledge": [
+        0,
+        30
+      ],
+      "confidence": "Unsure",
+      "priority": "P0",
+      "severity": "big",
+      "evidence": "Treated matching hashes as replacement",
+      "question_ids": [
+        "B01-07"
+      ],
+      "sources": [
+        "Gaps/B01-2026-12-17.md"
+      ],
+      "identified": "2026-12-17",
+      "last_assessed": "2026-12-17",
+      "minutes": 90,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 1,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "evidence": "Treated matching hashes as replacement",
+          "result": "incorrect",
+          "question": "B01-07",
+          "confidence": "Unsure"
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-008",
+      "title": "HashMap resizing and treeification in OpenJDK",
+      "category": "Core Java",
+      "subcategory": "capacity",
+      "subtopics": [
+        "capacity",
+        "bucket splitting",
+        "tree bins"
+      ],
+      "description": "Explain HashMap resizing and treeification in OpenJDK with a production example. Cover capacity, bucket splitting, tree bins.",
+      "knowledge": null,
+      "confidence": "Clarify",
+      "priority": "P0",
+      "severity": "big",
+      "evidence": "Self-reported unfamiliar. Clarification requested at capacity 32.",
+      "question_ids": [
+        "B01-08"
+      ],
+      "sources": [
+        "Gaps/B01-2026-12-17.md"
+      ],
+      "identified": "2026-12-17",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [
+        "KG-007"
+      ],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "evidence": "Self-reported unfamiliar. Clarification requested at capacity 32.",
+          "result": "clarification",
+          "question": "B01-08"
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-009",
+      "title": "Mutable keys and failed map lookups",
+      "category": "Core Java",
+      "subcategory": "Mutable map keys",
+      "subtopics": [
+        "Mutable map keys",
+        "Explain lookup after mutation and safe key design without choices"
+      ],
+      "description": "Explain lookup after mutation and safe key design without choices",
+      "knowledge": [
+        35,
+        65
+      ],
+      "confidence": "Unsure",
+      "priority": "P0",
+      "severity": "medium",
+      "evidence": "Correctly denied automatic movement",
+      "question_ids": [
+        "B01-09"
+      ],
+      "sources": [
+        "Gaps/B01-2026-12-17.md"
+      ],
+      "identified": "2026-12-17",
+      "last_assessed": "2026-12-17",
+      "minutes": 30,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 1,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "evidence": "Correctly denied automatic movement",
+          "result": "correct",
+          "question": "B01-09",
+          "confidence": "Unsure"
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-010",
+      "title": "Try-with-resources and suppressed exceptions",
+      "category": "Core Java",
+      "subcategory": "Exception precedence",
+      "subtopics": [
+        "Exception precedence",
+        "Trace body failure, two failed closes and successful body separately"
+      ],
+      "description": "Trace body failure, two failed closes and successful body separately",
+      "knowledge": [
+        0,
+        30
+      ],
+      "confidence": "Sure",
+      "priority": "P0",
+      "severity": "medium",
+      "evidence": "Reversed primary and suppressed exceptions, recognized both exist",
+      "question_ids": [
+        "B01-10"
+      ],
+      "sources": [
+        "Gaps/B01-2026-12-17.md"
+      ],
+      "identified": "2026-12-17",
+      "last_assessed": "2026-12-17",
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 1,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "evidence": "Reversed primary and suppressed exceptions, recognized both exist",
+          "result": "incorrect",
+          "question": "B01-10",
+          "confidence": "Sure"
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-011",
+      "title": "Visibility and atomicity of shared counters",
+      "category": "Core Java",
+      "subcategory": "Visibility and atomicity",
+      "subtopics": [
+        "Visibility and atomicity",
+        "Explain one interleaving and distinguish visibility, ordering and mutual exclusion"
+      ],
+      "description": "Explain one interleaving and distinguish visibility, ordering and mutual exclusion",
+      "knowledge": [
+        25,
+        55
+      ],
+      "confidence": "Guessing",
+      "priority": "P0",
+      "severity": "big",
+      "evidence": "Accurate visibility intuition. Correct judgment by guess. Cannot define atomicity",
+      "question_ids": [
+        "B01-11"
+      ],
+      "sources": [
+        "Gaps/B01-2026-12-17.md",
+        "Gaps/Domains/Concurrency-and-Race-Conditions.md"
+      ],
+      "identified": "2026-12-17",
+      "last_assessed": "2026-12-17",
+      "minutes": 120,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Open",
+      "correct": 1,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "evidence": "Accurate visibility intuition. Correct judgment by guess. Cannot define atomicity",
+          "result": "correct",
+          "question": "B01-11",
+          "confidence": "Guessing"
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-012",
+      "title": "JWT timing claims and validation",
+      "category": "Spring and migrations",
+      "subcategory": "JWT timing",
+      "subtopics": [
+        "JWT timing",
+        "Explain a correctly signed token that is too early. Contrast exp"
+      ],
+      "description": "Explain a correctly signed token that is too early. Contrast exp",
+      "knowledge": [
+        0,
+        30
+      ],
+      "confidence": "DK",
+      "priority": "P1",
+      "severity": "small",
+      "evidence": "Previously discussed, now unable to locate or expand nbf",
+      "question_ids": [
+        "B01-12"
+      ],
+      "sources": [
+        "Gaps/B01-2026-12-17.md",
+        "Gaps/Terminology/JWT-Parts.md",
+        "Gaps/Terminology/Interview-Precision-and-Retry.md"
+      ],
+      "identified": "2026-10-25",
+      "last_assessed": "2026-12-17",
+      "minutes": 15,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "evidence": "Previously discussed, now unable to locate or expand nbf",
+          "result": "unknown",
+          "question": "B01-12",
+          "confidence": "DK"
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-013",
+      "title": "Spring bean selection at an injection point",
+      "category": "Spring and migrations",
+      "subcategory": "Bean selection",
+      "subtopics": [
+        "Bean selection",
+        "Test two consumers with different needs"
+      ],
+      "description": "Test two consumers with different needs",
+      "knowledge": [
+        50,
+        80
+      ],
+      "confidence": "Sure",
+      "priority": "P1",
+      "severity": "maintain",
+      "evidence": "Chose local qualification",
+      "question_ids": [
+        "B01-13"
+      ],
+      "sources": [
+        "Gaps/B01-2026-12-17.md"
+      ],
+      "identified": "2026-12-17",
+      "last_assessed": "2026-12-17",
+      "minutes": 30,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 1,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "evidence": "Chose local qualification",
+          "result": "correct",
+          "question": "B01-13",
+          "confidence": "Sure"
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-014",
+      "title": "Hibernate lazy loading and N+1 detection",
+      "category": "Spring and migrations",
+      "subcategory": "N+1 recognition",
+      "subtopics": [
+        "N+1 recognition",
+        "Measure before and after a fetch change. Check pagination and result size"
+      ],
+      "description": "Measure before and after a fetch change. Check pagination and result size",
+      "knowledge": [
+        75,
+        100
+      ],
+      "confidence": "Sure",
+      "priority": "P1",
+      "severity": "maintain",
+      "evidence": "Named, counted and explained all 31 reads independently",
+      "question_ids": [
+        "B01-14"
+      ],
+      "sources": [
+        "Gaps/B01-2026-12-17.md",
+        "Gaps/Domains/JPA-N-plus-one.md"
+      ],
+      "identified": "2026-10-15",
+      "last_assessed": "2026-12-17",
+      "minutes": 60,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 1,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "evidence": "Named, counted and explained all 31 reads independently",
+          "result": "correct",
+          "question": "B01-14",
+          "confidence": "Sure"
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-015",
+      "title": "Choosing a PostgreSQL B-tree for an ordered query",
+      "category": "Database",
+      "subcategory": "Index selection",
+      "subtopics": [
+        "Index selection",
+        "Explain B-tree ordering and cost. Compare plans with and without a sort"
+      ],
+      "description": "Explain B-tree ordering and cost. Compare plans with and without a sort",
+      "knowledge": [
+        0,
+        30
+      ],
+      "confidence": "DK",
+      "priority": "P2",
+      "severity": "big",
+      "evidence": "Could not select an index, explicitly reports a major gap",
+      "question_ids": [
+        "B01-15"
+      ],
+      "sources": [
+        "Gaps/B01-2026-12-17.md",
+        "Gaps/Domains/Database-Indexes-and-Query-Plans.md",
+        "Gaps/Hands-On/PostgreSQL-Explain-Index-Lab.md"
+      ],
+      "identified": "2026-10-25",
+      "last_assessed": "2026-12-17",
+      "minutes": 180,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Open",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "evidence": "Could not select an index, explicitly reports a major gap",
+          "result": "unknown",
+          "question": "B01-15",
+          "confidence": "DK"
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-016",
+      "title": "Heap dumps and paths to GC roots",
+      "category": "Core Java",
+      "subcategory": "Heap diagnostics",
+      "subtopics": [
+        "Heap diagnostics",
+        "Choose dump vs histogram vs thread dump. Trace one retaining path"
+      ],
+      "description": "Choose dump vs histogram vs thread dump. Trace one retaining path",
+      "knowledge": [
+        0,
+        30
+      ],
+      "confidence": "DK",
+      "priority": "P0",
+      "severity": "small recall",
+      "evidence": "Could not name the artifact. GC theory remains untested",
+      "question_ids": [
+        "B01-16"
+      ],
+      "sources": [
+        "Gaps/B01-2026-12-17.md",
+        "Gaps/Hands-On/JVM-Heap-Diagnostics-Lab.md"
+      ],
+      "identified": "2026-10-25",
+      "last_assessed": "2026-12-17",
+      "minutes": 60,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Open",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "evidence": "Could not name the artifact. GC theory remains untested",
+          "result": "unknown",
+          "question": "B01-16",
+          "confidence": "DK"
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-017",
+      "title": "Lowest-cost worker selection",
+      "category": "Problem solving",
+      "subcategory": "Minimum selection",
+      "subtopics": [
+        "Minimum selection",
+        "Defend tight worst-case cost. Implement both Java 8 variants"
+      ],
+      "description": "Defend tight worst-case cost. Implement both Java 8 variants",
+      "knowledge": [
+        0,
+        30
+      ],
+      "confidence": "Unsure",
+      "priority": "P0",
+      "severity": "medium",
+      "evidence": "Recognized sorting as possible, assumed it necessary",
+      "question_ids": [
+        "B01-17",
+        "B01-21"
+      ],
+      "sources": [
+        "Gaps/B01-2026-12-17.md",
+        "Gaps/Domains/Worker-Assignment-and-Scheduling.md"
+      ],
+      "identified": "2026-10-21",
+      "last_assessed": "2026-12-17",
+      "minutes": 75,
+      "status": "active",
+      "hands_on": true,
+      "eligible": false,
+      "practical_ability": "Open",
+      "correct": 0,
+      "incorrect": 1,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "evidence": "Recognized sorting as possible, assumed it necessary",
+          "result": "incorrect",
+          "question": "B01-17",
+          "confidence": "Unsure"
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-018",
+      "title": "Signed integer comparison at the boundaries",
+      "category": "Problem solving",
+      "subcategory": "Comparator safety",
+      "subtopics": [
+        "Comparator safety",
+        "Check sign and reversed inputs at both integer limits"
+      ],
+      "description": "Check sign and reversed inputs at both integer limits",
+      "knowledge": [
+        0,
+        30
+      ],
+      "confidence": "Guessing",
+      "priority": "P0",
+      "severity": "medium",
+      "evidence": "Accepted subtraction for all signed values",
+      "question_ids": [
+        "B01-18",
+        "B01-21"
+      ],
+      "sources": [
+        "Gaps/B01-2026-12-17.md",
+        "Gaps/Terminology/Java-Comparators-and-Complexity.md"
+      ],
+      "identified": "2026-10-21",
+      "last_assessed": "2026-12-17",
+      "minutes": 30,
+      "status": "active",
+      "hands_on": true,
+      "eligible": false,
+      "practical_ability": "Open",
+      "correct": 0,
+      "incorrect": 1,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "evidence": "Accepted subtraction for all signed values",
+          "result": "incorrect",
+          "question": "B01-18",
+          "confidence": "Guessing"
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-019",
+      "title": "Palindrome memory constraints",
+      "category": "Problem solving",
+      "subcategory": "Auxiliary space",
+      "subtopics": [
+        "Auxiliary space",
+        "Account for each allocation. Solve independently, then repeat on a fresh input"
+      ],
+      "description": "Account for each allocation. Solve independently, then repeat on a fresh input",
+      "knowledge": [
+        0,
+        30
+      ],
+      "confidence": "Guessing",
+      "priority": "P0",
+      "severity": "medium",
+      "evidence": "Counted a full copy but assumed it required",
+      "question_ids": [
+        "B01-19",
+        "B01-23"
+      ],
+      "sources": [
+        "Gaps/B01-2026-12-17.md"
+      ],
+      "identified": "2026-12-17",
+      "last_assessed": "2026-12-17",
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": false,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 1,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "evidence": "Counted a full copy but assumed it required",
+          "result": "incorrect",
+          "question": "B01-19",
+          "confidence": "Guessing"
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-020",
+      "title": "Daily temperature waiting times",
+      "category": "Problem solving",
+      "subcategory": "Warmer-day state",
+      "subtopics": [
+        "Warmer-day state",
+        "Attempt 22 without prompts. Explain equal values and amortized cost afterward"
+      ],
+      "description": "Attempt 22 without prompts. Explain equal values and amortized cost afterward",
+      "knowledge": [
+        0,
+        30
+      ],
+      "confidence": "DK",
+      "priority": "P0",
+      "severity": "big",
+      "evidence": "Self-reported unfamiliarity. Selected a set, no independent rationale",
+      "question_ids": [
+        "B01-20",
+        "B01-22"
+      ],
+      "sources": [
+        "Gaps/B01-2026-12-17.md"
+      ],
+      "identified": "2026-12-17",
+      "last_assessed": "2026-12-17",
+      "minutes": 90,
+      "status": "active",
+      "hands_on": true,
+      "eligible": false,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "evidence": "Self-reported unfamiliarity. Selected a set, no independent rationale",
+          "result": "unknown",
+          "question": "B01-20",
+          "confidence": "DK"
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-021",
+      "title": "ConcurrentHashMap writes and reads",
+      "category": "Core Java",
+      "subcategory": "per-key atomicity",
+      "subtopics": [
+        "per-key atomicity",
+        "contention",
+        "visibility"
+      ],
+      "description": "Explain ConcurrentHashMap writes and reads with a production example. Cover per-key atomicity, contention, visibility.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P0",
+      "severity": "big",
+      "evidence": "Requested depth beyond the B01 checks. Unassessed independently.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/B01-2026-12-17.md",
+        "Gaps/Domains/Concurrency-and-Race-Conditions.md"
+      ],
+      "identified": "2026-12-17",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [
+        "KG-007",
+        "KG-011"
+      ],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "evidence": "Requested depth beyond the B01 checks. Unassessed independently."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-022",
+      "title": "Thread-safe collection selection",
+      "category": "Core Java",
+      "subcategory": "synchronized wrappers",
+      "subtopics": [
+        "synchronized wrappers",
+        "copy-on-write lists",
+        "weakly consistent iteration"
+      ],
+      "description": "Explain Thread-safe collection selection with a production example. Cover synchronized wrappers, copy-on-write lists, weakly consistent iteration.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P0",
+      "severity": "big",
+      "evidence": "Requested depth beyond the B01 checks. Unassessed independently.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/B01-2026-12-17.md",
+        "Gaps/Domains/Concurrency-and-Race-Conditions.md"
+      ],
+      "identified": "2026-12-17",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [
+        "KG-011"
+      ],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "evidence": "Requested depth beyond the B01 checks. Unassessed independently."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-023",
+      "title": "Mutable values inside concurrent maps",
+      "category": "Core Java",
+      "subcategory": "value ownership",
+      "subtopics": [
+        "value ownership",
+        "compound updates",
+        "multi-key invariants"
+      ],
+      "description": "Explain Mutable values inside concurrent maps with a production example. Cover value ownership, compound updates, multi-key invariants.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P0",
+      "severity": "big",
+      "evidence": "Requested depth beyond the B01 checks. Unassessed independently.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/B01-2026-12-17.md",
+        "Gaps/Domains/Concurrency-and-Race-Conditions.md"
+      ],
+      "identified": "2026-12-17",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [
+        "KG-021"
+      ],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "evidence": "Requested depth beyond the B01 checks. Unassessed independently."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-024",
+      "title": "StringBuilder capacity and storage",
+      "category": "Core Java",
+      "subcategory": "buffer growth",
+      "subtopics": [
+        "buffer growth",
+        "allocation",
+        "thread confinement"
+      ],
+      "description": "Explain StringBuilder capacity and storage with a production example. Cover buffer growth, allocation, thread confinement.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P0",
+      "severity": "big",
+      "evidence": "Requested depth beyond the B01 checks. Unassessed independently.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/B01-2026-12-17.md"
+      ],
+      "identified": "2026-12-17",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "evidence": "Requested depth beyond the B01 checks. Unassessed independently."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-025",
+      "title": "HashMap bucket addressing",
+      "category": "Core Java",
+      "subcategory": "spread hashes",
+      "subtopics": [
+        "spread hashes",
+        "table capacity",
+        "load factor"
+      ],
+      "description": "Explain HashMap bucket addressing with a production example. Cover spread hashes, table capacity, load factor.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P0",
+      "severity": "big",
+      "evidence": "Requested depth beyond the B01 checks. Unassessed independently.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/B01-2026-12-17.md",
+        "Gaps/Domains/Concurrency-and-Race-Conditions.md"
+      ],
+      "identified": "2026-12-17",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "evidence": "Requested depth beyond the B01 checks. Unassessed independently."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-026",
+      "title": "JVM garbage collection and object lifetime",
+      "category": "Core Java",
+      "subcategory": "reachability",
+      "subtopics": [
+        "reachability",
+        "live set",
+        "allocation rate"
+      ],
+      "description": "Explain JVM garbage collection and object lifetime with a production example. Cover reachability, live set, allocation rate.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P0",
+      "severity": "big",
+      "evidence": "Requested depth beyond the B01 checks. Unassessed independently.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/B01-2026-12-17.md"
+      ],
+      "identified": "2026-12-17",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "evidence": "Requested depth beyond the B01 checks. Unassessed independently."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-027",
+      "title": "Monitor ownership and lock contention",
+      "category": "Core Java",
+      "subcategory": "mutual exclusion",
+      "subtopics": [
+        "mutual exclusion",
+        "reentrancy",
+        "deadlock"
+      ],
+      "description": "Explain Monitor ownership and lock contention with a production example. Cover mutual exclusion, reentrancy, deadlock.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P0",
+      "severity": "big",
+      "evidence": "Requested depth beyond the B01 checks. Unassessed independently.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/B01-2026-12-17.md",
+        "Gaps/Domains/Concurrency-and-Race-Conditions.md"
+      ],
+      "identified": "2026-12-17",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [
+        "KG-011"
+      ],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "evidence": "Requested depth beyond the B01 checks. Unassessed independently."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-028",
+      "title": "Ordered sets and uniqueness",
+      "category": "Core Java",
+      "subcategory": "TreeSet ordering",
+      "subtopics": [
+        "TreeSet ordering",
+        "LinkedHashSet encounter order"
+      ],
+      "description": "Explain Ordered sets and uniqueness with a production example. Cover TreeSet ordering, LinkedHashSet encounter order.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P0",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/Interview-Review-2026-10-29.md"
+      ],
+      "identified": "2026-10-29",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-10-29",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-029",
+      "title": "Comparable and Comparator APIs",
+      "category": "Core Java",
+      "subcategory": "method references",
+      "subtopics": [
+        "method references",
+        "chained ordering",
+        "stream sorting"
+      ],
+      "description": "Explain Comparable and Comparator APIs with a production example. Cover method references, chained ordering, stream sorting.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P0",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Hands-On/Java-Sorting-Comparable-Comparator-Streams.md"
+      ],
+      "identified": "2026-11-06",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-11-06",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-030",
+      "title": "Strategy and branching",
+      "category": "Core Java",
+      "subcategory": "composition",
+      "subtopics": [
+        "composition",
+        "behavior selection"
+      ],
+      "description": "Explain Strategy and branching with a production example. Cover composition, behavior selection.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P0",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/Interview-Review-2026-10-27.md"
+      ],
+      "identified": "2026-10-27",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-10-27",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-031",
+      "title": "Adapter versus Proxy",
+      "category": "Core Java",
+      "subcategory": "legacy wrappers",
+      "subtopics": [
+        "legacy wrappers",
+        "interface translation"
+      ],
+      "description": "Explain Adapter versus Proxy with a production example. Cover legacy wrappers, interface translation.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P0",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/Interview-Review-2026-10-29.md"
+      ],
+      "identified": "2026-10-29",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-10-29",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-032",
+      "title": "Java 8 to 17 migration",
+      "category": "Spring and migrations",
+      "subcategory": "removed modules",
+      "subtopics": [
+        "removed modules",
+        "reflective access"
+      ],
+      "description": "Explain Java 8 to 17 migration with a production example. Cover removed modules, reflective access.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P1",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/Migration-Ownership-Story.md"
+      ],
+      "identified": "2026-10-27",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-10-27",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-033",
+      "title": "Java 17 to 21 migration",
+      "category": "Spring and migrations",
+      "subcategory": "virtual threads",
+      "subtopics": [
+        "virtual threads",
+        "library compatibility"
+      ],
+      "description": "Explain Java 17 to 21 migration with a production example. Cover virtual threads, library compatibility.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P1",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/Migration-Ownership-Story.md",
+        "Gaps/B01-2026-12-17.md"
+      ],
+      "identified": "2026-12-17",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-034",
+      "title": "Java 21 to 25 migration",
+      "category": "Spring and migrations",
+      "subcategory": "preview features",
+      "subtopics": [
+        "preview features",
+        "toolchains"
+      ],
+      "description": "Explain Java 21 to 25 migration with a production example. Cover preview features, toolchains.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P1",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/Migration-Ownership-Story.md",
+        "Gaps/B01-2026-12-17.md"
+      ],
+      "identified": "2026-12-17",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-035",
+      "title": "Spring Boot 2.3 to 2.7 upgrade",
+      "category": "Spring and migrations",
+      "subcategory": "configuration changes",
+      "subtopics": [
+        "configuration changes",
+        "deprecated APIs"
+      ],
+      "description": "Explain Spring Boot 2.3 to 2.7 upgrade with a production example. Cover configuration changes, deprecated APIs.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P1",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/Migration-Ownership-Story.md",
+        "Gaps/B01-2026-12-17.md"
+      ],
+      "identified": "2026-12-17",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-036",
+      "title": "Boot 3 and Hibernate 6 migration",
+      "category": "Spring and migrations",
+      "subcategory": "Jakarta namespaces",
+      "subtopics": [
+        "Jakarta namespaces",
+        "ORM regressions"
+      ],
+      "description": "Explain Boot 3 and Hibernate 6 migration with a production example. Cover Jakarta namespaces, ORM regressions.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P1",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/Migration-Ownership-Story.md",
+        "Gaps/B01-2026-12-17.md"
+      ],
+      "identified": "2026-12-17",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-037",
+      "title": "Spring Security configuration migration",
+      "category": "Spring and migrations",
+      "subcategory": "SecurityFilterChain",
+      "subtopics": [
+        "SecurityFilterChain",
+        "chain order"
+      ],
+      "description": "Explain Spring Security configuration migration with a production example. Cover SecurityFilterChain, chain order.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P1",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/Migration-Ownership-Story.md",
+        "Gaps/B01-2026-12-17.md"
+      ],
+      "identified": "2026-12-17",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-038",
+      "title": "Spring Boot 3.5 upgrade",
+      "category": "Spring and migrations",
+      "subcategory": "version support",
+      "subtopics": [
+        "version support",
+        "regression checks"
+      ],
+      "description": "Explain Spring Boot 3.5 upgrade with a production example. Cover version support, regression checks.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P1",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/Migration-Ownership-Story.md",
+        "Gaps/B01-2026-12-17.md"
+      ],
+      "identified": "2026-12-17",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-039",
+      "title": "Tracing migration",
+      "category": "Spring and migrations",
+      "subcategory": "Sleuth",
+      "subtopics": [
+        "Sleuth",
+        "Micrometer",
+        "propagation"
+      ],
+      "description": "Explain Tracing migration with a production example. Cover Sleuth, Micrometer, propagation.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P1",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/Migration-Ownership-Story.md",
+        "Gaps/B01-2026-12-17.md"
+      ],
+      "identified": "2026-12-17",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-040",
+      "title": "OpenAPI migration",
+      "category": "Spring and migrations",
+      "subcategory": "Springfox",
+      "subtopics": [
+        "Springfox",
+        "Springdoc"
+      ],
+      "description": "Explain OpenAPI migration with a production example. Cover Springfox, Springdoc.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P1",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/Migration-Ownership-Story.md",
+        "Gaps/B01-2026-12-17.md"
+      ],
+      "identified": "2026-12-17",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-041",
+      "title": "Mapping migration",
+      "category": "Spring and migrations",
+      "subcategory": "Dozer",
+      "subtopics": [
+        "Dozer",
+        "ModelMapper",
+        "null handling"
+      ],
+      "description": "Explain Mapping migration with a production example. Cover Dozer, ModelMapper, null handling.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P1",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/Migration-Ownership-Story.md",
+        "Gaps/B01-2026-12-17.md"
+      ],
+      "identified": "2026-12-17",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-042",
+      "title": "JPA count projections",
+      "category": "Spring and migrations",
+      "subcategory": "query shape",
+      "subtopics": [
+        "query shape",
+        "DTO records"
+      ],
+      "description": "Explain JPA count projections with a production example. Cover query shape, DTO records.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P1",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/Java-Records-and-JPA-Projections.md"
+      ],
+      "identified": "2026-10-25",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-10-25",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-043",
+      "title": "Optimistic locking and stale updates",
+      "category": "Spring and migrations",
+      "subcategory": "entity versions",
+      "subtopics": [
+        "entity versions",
+        "conflict handling"
+      ],
+      "description": "Explain Optimistic locking and stale updates with a production example. Cover entity versions, conflict handling.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P1",
+      "severity": "unassessed",
+      "evidence": "Recognized the term in October Q30 and explicitly reported missing the mechanism.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/Interview-Review-2026-10-29.md"
+      ],
+      "identified": "2026-10-29",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-10-29",
+          "evidence": "Recognized the term in October Q30 and explicitly reported missing the mechanism."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-044",
+      "title": "Tenant isolation in SQL",
+      "category": "Database",
+      "subcategory": "tenant identifiers",
+      "subtopics": [
+        "tenant identifiers",
+        "access boundaries"
+      ],
+      "description": "Explain Tenant isolation in SQL with a production example. Cover tenant identifiers, access boundaries.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P2",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/Database-Indexes-and-Query-Plans.md",
+        "Gaps/B01-2026-12-17.md"
+      ],
+      "identified": "2026-12-17",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-045",
+      "title": "Reading PostgreSQL execution plans",
+      "category": "Database",
+      "subcategory": "EXPLAIN ANALYZE",
+      "subtopics": [
+        "EXPLAIN ANALYZE",
+        "buffers",
+        "estimation errors"
+      ],
+      "description": "Explain Reading PostgreSQL execution plans with a production example. Cover EXPLAIN ANALYZE, buffers, estimation errors.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P2",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Hands-On/PostgreSQL-Explain-Index-Lab.md"
+      ],
+      "identified": "2026-10-25",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-10-25",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-046",
+      "title": "PostgreSQL index types",
+      "category": "Database",
+      "subcategory": "hash",
+      "subtopics": [
+        "hash",
+        "GIN",
+        "GiST",
+        "BRIN"
+      ],
+      "description": "Explain PostgreSQL index types with a production example. Cover hash, GIN, GiST, BRIN.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P2",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/Database-Indexes-and-Query-Plans.md",
+        "Gaps/B01-2026-12-17.md"
+      ],
+      "identified": "2026-12-17",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-047",
+      "title": "Covering indexes and write costs",
+      "category": "Database",
+      "subcategory": "INCLUDE",
+      "subtopics": [
+        "INCLUDE",
+        "index-only scans",
+        "maintenance"
+      ],
+      "description": "Explain Covering indexes and write costs with a production example. Cover INCLUDE, index-only scans, maintenance.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P2",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/Database-Indexes-and-Query-Plans.md",
+        "Gaps/B01-2026-12-17.md"
+      ],
+      "identified": "2026-12-17",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-048",
+      "title": "Keyset pagination",
+      "category": "Database",
+      "subcategory": "stable tie breakers",
+      "subtopics": [
+        "stable tie breakers",
+        "cursor predicates"
+      ],
+      "description": "Explain Keyset pagination with a production example. Cover stable tie breakers, cursor predicates.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P2",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Hands-On/Pagination-Manual-Practice.md"
+      ],
+      "identified": "2026-10-29",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-10-29",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-049",
+      "title": "Composite uniqueness constraints",
+      "category": "Database",
+      "subcategory": "role assignments",
+      "subtopics": [
+        "role assignments",
+        "business invariants"
+      ],
+      "description": "Explain Composite uniqueness constraints with a production example. Cover role assignments, business invariants.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P2",
+      "severity": "unassessed",
+      "evidence": "A triple uniqueness key still permitted multiple roles per worker and project.",
+      "question_ids": [
+        "2026-10-29-Q29"
+      ],
+      "sources": [
+        "Gaps/Domains/Interview-Review-2026-10-29.md"
+      ],
+      "identified": "2026-10-29",
+      "last_assessed": "2026-10-29",
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 1,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-10-29",
+          "evidence": "A triple uniqueness key still permitted multiple roles per worker and project.",
+          "result": "incorrect"
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-050",
+      "title": "SQL absence and aggregation",
+      "category": "Database",
+      "subcategory": "anti-joins",
+      "subtopics": [
+        "anti-joins",
+        "zero counts",
+        "grouping keys"
+      ],
+      "description": "Explain SQL absence and aggregation with a production example. Cover anti-joins, zero counts, grouping keys.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P2",
+      "severity": "unassessed",
+      "evidence": "Contact-level filtering and grouping failed to show absence per invoice.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/Valeo-Exam-Follow-Up-2026-11-13.md"
+      ],
+      "identified": "2026-11-13",
+      "last_assessed": "2026-11-13",
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 1,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-11-13",
+          "evidence": "Contact-level filtering and grouping failed to show absence per invoice.",
+          "result": "incorrect"
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-051",
+      "title": "Cache-aside invalidation",
+      "category": "Architecture",
+      "subcategory": "stale writes",
+      "subtopics": [
+        "stale writes",
+        "expiry"
+      ],
+      "description": "Explain Cache-aside invalidation with a production example. Cover stale writes, expiry.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P3",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/Cache-aside-invalidation.md"
+      ],
+      "identified": "2026-10-15",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-10-15",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-052",
+      "title": "Cache write policies",
+      "category": "Architecture",
+      "subcategory": "write-through",
+      "subtopics": [
+        "write-through",
+        "write-behind",
+        "write-around"
+      ],
+      "description": "Explain Cache write policies with a production example. Cover write-through, write-behind, write-around.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P3",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/Caching-Patterns-A-to-Z.md"
+      ],
+      "identified": "2026-11-30",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-11-30",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-053",
+      "title": "Cache stampede prevention",
+      "category": "Architecture",
+      "subcategory": "request coalescing",
+      "subtopics": [
+        "request coalescing",
+        "expiry jitter"
+      ],
+      "description": "Explain Cache stampede prevention with a production example. Cover request coalescing, expiry jitter.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P3",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/Caching-Patterns-A-to-Z.md"
+      ],
+      "identified": "2026-11-30",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-11-30",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-054",
+      "title": "Domain boundaries",
+      "category": "Architecture",
+      "subcategory": "bounded contexts",
+      "subtopics": [
+        "bounded contexts",
+        "aggregates"
+      ],
+      "description": "Explain Domain boundaries with a production example. Cover bounded contexts, aggregates.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P3",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/DDD.md"
+      ],
+      "identified": "2026-10-15",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-10-15",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-055",
+      "title": "Deployment strategies",
+      "category": "Architecture",
+      "subcategory": "canary",
+      "subtopics": [
+        "canary",
+        "blue-green",
+        "rollback"
+      ],
+      "description": "Explain Deployment strategies with a production example. Cover canary, blue-green, rollback.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P3",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/Deployment-Strategies.md"
+      ],
+      "identified": "2026-10-15",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-10-15",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-056",
+      "title": "Redis delayed queues",
+      "category": "Architecture",
+      "subcategory": "sorted sets",
+      "subtopics": [
+        "sorted sets",
+        "atomic claims"
+      ],
+      "description": "Explain Redis delayed queues with a production example. Cover sorted sets, atomic claims.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P3",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/Redis-Queue-and-Scheduler.md"
+      ],
+      "identified": "2026-11-30",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-11-30",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-057",
+      "title": "Redis queue delivery",
+      "category": "Architecture",
+      "subcategory": "consumer groups",
+      "subtopics": [
+        "consumer groups",
+        "pending entries",
+        "recovery"
+      ],
+      "description": "Explain Redis queue delivery with a production example. Cover consumer groups, pending entries, recovery.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P3",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/Redis-Queue-and-Scheduler.md"
+      ],
+      "identified": "2026-11-30",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-11-30",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-058",
+      "title": "Transactional outbox delivery",
+      "category": "Architecture",
+      "subcategory": "relay failure",
+      "subtopics": [
+        "relay failure",
+        "deduplication"
+      ],
+      "description": "Explain Transactional outbox delivery with a production example. Cover relay failure, deduplication.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P3",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/Interview-Review-2026-10-29.md"
+      ],
+      "identified": "2026-10-29",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-10-29",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-059",
+      "title": "Kafka and RabbitMQ acknowledgements",
+      "category": "Architecture",
+      "subcategory": "offsets",
+      "subtopics": [
+        "offsets",
+        "redelivery"
+      ],
+      "description": "Explain Kafka and RabbitMQ acknowledgements with a production example. Cover offsets, redelivery.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P3",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/Interview-Review-2026-10-29.md"
+      ],
+      "identified": "2026-10-29",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-10-29",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-060",
+      "title": "Direct multipart uploads",
+      "category": "Architecture",
+      "subcategory": "authorization",
+      "subtopics": [
+        "authorization",
+        "completion checks"
+      ],
+      "description": "Explain Direct multipart uploads with a production example. Cover authorization, completion checks.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P3",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/Interview-Review-2026-10-29.md"
+      ],
+      "identified": "2026-10-29",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-10-29",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-061",
+      "title": "Cookies and opaque session tokens",
+      "category": "Architecture",
+      "subcategory": "transport",
+      "subtopics": [
+        "transport",
+        "server sessions"
+      ],
+      "description": "Explain Cookies and opaque session tokens with a production example. Cover transport, server sessions.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P3",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Terminology/JWT-Parts.md"
+      ],
+      "identified": "2026-11-30",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-11-30",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-062",
+      "title": "Certificate workflow recovery",
+      "category": "Architecture",
+      "subcategory": "retry boundaries",
+      "subtopics": [
+        "retry boundaries",
+        "failure diagnosis"
+      ],
+      "description": "Explain Certificate workflow recovery with a production example. Cover retry boundaries, failure diagnosis.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P3",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/Learning-and-Certificate-Recovery.md"
+      ],
+      "identified": "2026-12-17",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-063",
+      "title": "REST resource design",
+      "category": "Architecture",
+      "subcategory": "URI stability",
+      "subtopics": [
+        "URI stability",
+        "HTTP semantics"
+      ],
+      "description": "Explain REST resource design with a production example. Cover URI stability, HTTP semantics.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P3",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/Valeo-Exam-Follow-Up-2026-11-13.md"
+      ],
+      "identified": "2026-11-13",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-11-13",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-064",
+      "title": "Playwright API concurrency testing",
+      "category": "Testing and tools",
+      "subcategory": "isolated sessions",
+      "subtopics": [
+        "isolated sessions",
+        "race verification"
+      ],
+      "description": "Explain Playwright API concurrency testing with a production example. Cover isolated sessions, race verification.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P4",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Hands-On/Playwright-Practice.md"
+      ],
+      "identified": "2026-12-17",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-065",
+      "title": "JUnit 4 to Jupiter",
+      "category": "Testing and tools",
+      "subcategory": "test discovery",
+      "subtopics": [
+        "test discovery",
+        "lifecycle"
+      ],
+      "description": "Explain JUnit 4 to Jupiter with a production example. Cover test discovery, lifecycle.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P4",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/Migration-Ownership-Story.md",
+        "Gaps/B01-2026-12-17.md"
+      ],
+      "identified": "2026-12-17",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-066",
+      "title": "Frontier model terminology",
+      "category": "AI",
+      "subcategory": "model comparison",
+      "subtopics": [
+        "model comparison",
+        "evidence"
+      ],
+      "description": "Explain Frontier model terminology with a production example. Cover model comparison, evidence.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P5",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Terminology/Frontier-Models.md"
+      ],
+      "identified": "2026-12-07",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-12-07",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-067",
+      "title": "LangGraph workflow coordination",
+      "category": "AI",
+      "subcategory": "fan-out",
+      "subtopics": [
+        "fan-out",
+        "reducers"
+      ],
+      "description": "Explain LangGraph workflow coordination with a production example. Cover fan-out, reducers.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P5",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Terminology/System-Design-and-AI-Recall.md"
+      ],
+      "identified": "2026-12-01",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-12-01",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-068",
+      "title": "MCP tool integration",
+      "category": "AI",
+      "subcategory": "SDK",
+      "subtopics": [
+        "SDK",
+        "tool boundaries"
+      ],
+      "description": "Explain MCP tool integration with a production example. Cover SDK, tool boundaries.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P5",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Terminology/System-Design-and-AI-Recall.md"
+      ],
+      "identified": "2026-12-01",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-12-01",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-069",
+      "title": "Rate limiting",
+      "category": "Architecture",
+      "subcategory": "Rate limiting",
+      "subtopics": [
+        "Rate limiting",
+        "Design a per-tenant limiter across three Spring Boot instances",
+        " handle Redis failure and bursts."
+      ],
+      "description": "Limits requests or work per identity and time window to protect capacity.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P3",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/System-Design-and-AI-Concepts.md"
+      ],
+      "identified": "2026-11-29",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-070",
+      "title": "Consistent hashing",
+      "category": "Architecture",
+      "subcategory": "Consistent hashing",
+      "subtopics": [
+        "Consistent hashing",
+        "Explain what changes when a fourth cache node joins, and why a hot key remains a problem."
+      ],
+      "description": "Maps keys and nodes to a shared hash space so membership changes remap only a subset of keys.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P3",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/System-Design-and-AI-Concepts.md"
+      ],
+      "identified": "2026-11-29",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-071",
+      "title": "CAP theorem",
+      "category": "Architecture",
+      "subcategory": "CAP theorem",
+      "subtopics": [
+        "CAP theorem",
+        "Two replicas become disconnected. Which writes are rejected, or how are conflicts reconciled?"
+      ],
+      "description": "During a network partition, linearizable consistency and availability cannot both be guaranteed for all requests.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P3",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/System-Design-and-AI-Concepts.md"
+      ],
+      "identified": "2026-11-29",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-072",
+      "title": "Idempotency",
+      "category": "Architecture",
+      "subcategory": "Idempotency",
+      "subtopics": [
+        "Idempotency",
+        "A payment succeeded but the response timed out. Prevent a duplicate charge during simultaneous retries."
+      ],
+      "description": "Repeating the same logical operation has the same intended effect as performing it once.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P3",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/System-Design-and-AI-Concepts.md"
+      ],
+      "identified": "2026-11-29",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-073",
+      "title": "Circuit breaker",
+      "category": "Architecture",
+      "subcategory": "Circuit breaker",
+      "subtopics": [
+        "Circuit breaker",
+        "Explain state transitions and retry placement when a payment service becomes slow."
+      ],
+      "description": "Stops calling a failing dependency temporarily, then allows controlled recovery probes.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P3",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/System-Design-and-AI-Concepts.md"
+      ],
+      "identified": "2026-11-29",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-074",
+      "title": "WebSockets",
+      "category": "Architecture",
+      "subcategory": "WebSockets",
+      "subtopics": [
+        "WebSockets",
+        "Design notifications across two Spring Boot instances, including missed events and authentication."
+      ],
+      "description": "Persistent, full-duplex message channel between client and server.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P3",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/System-Design-and-AI-Concepts.md"
+      ],
+      "identified": "2026-11-29",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-075",
+      "title": "Publish/subscribe (pub/sub)",
+      "category": "Architecture",
+      "subcategory": "Publish/subscribe (pub/sub)",
+      "subtopics": [
+        "Publish/subscribe (pub/sub)",
+        "Billing and email must each receive OrderCreated, including when one service is offline."
+      ],
+      "description": "Publishers send events to topics independently of individual subscribers.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P3",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/System-Design-and-AI-Concepts.md"
+      ],
+      "identified": "2026-11-29",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-076",
+      "title": "Saga",
+      "category": "Architecture",
+      "subcategory": "Saga",
+      "subtopics": [
+        "Saga",
+        "Design inventory reservation, payment authorization and shipping",
+        " compensate failures and handle a crash after a local commit."
+      ],
+      "description": "Coordinates local transactions across services using compensating business actions.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P3",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/System-Design-and-AI-Concepts.md"
+      ],
+      "identified": "2026-11-29",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-077",
+      "title": "Leader election",
+      "category": "Architecture",
+      "subcategory": "Leader election",
+      "subtopics": [
+        "Leader election",
+        "A former leader resumes after a new leader takes over. Prevent both from updating the same resource."
+      ],
+      "description": "Selects an active leader among distributed participants.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P3",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/System-Design-and-AI-Concepts.md"
+      ],
+      "identified": "2026-11-29",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-078",
+      "title": "Transaction",
+      "category": "Database",
+      "subcategory": "Transaction",
+      "subtopics": [
+        "Transaction",
+        "Explain how to avoid overselling inventory while limiting transaction duration."
+      ],
+      "description": "A unit of database work that commits or rolls back together.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P2",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/System-Design-and-AI-Concepts.md"
+      ],
+      "identified": "2026-11-29",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-079",
+      "title": "Lock contention",
+      "category": "Database",
+      "subcategory": "Lock contention",
+      "subtopics": [
+        "Lock contention",
+        "Diagnose slow inventory updates and demonstrate a deadlock in two local sessions."
+      ],
+      "description": "Waiting caused by incompatible locks on shared resources.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P2",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/System-Design-and-AI-Concepts.md"
+      ],
+      "identified": "2026-11-29",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-080",
+      "title": "Durable execution",
+      "category": "Architecture",
+      "subcategory": "Durable execution",
+      "subtopics": [
+        "Durable execution",
+        "Restart a process after step two of a three-step workflow without repeating a charge."
+      ],
+      "description": "Persists workflow progress so work can recover after process failure.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P3",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/System-Design-and-AI-Concepts.md"
+      ],
+      "identified": "2026-11-29",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-081",
+      "title": "Sharding",
+      "category": "Database",
+      "subcategory": "Sharding",
+      "subtopics": [
+        "Sharding",
+        "Choose a shard key for an orders application and explain hot tenants."
+      ],
+      "description": "Distributes subsets of a dataset across separate nodes.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P2",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/System-Design-and-AI-Concepts.md"
+      ],
+      "identified": "2026-11-29",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-082",
+      "title": "Query locality",
+      "category": "Database",
+      "subcategory": "Query locality",
+      "subtopics": [
+        "Query locality",
+        "Compare sharding by restaurant versus by customer for an order-history query."
+      ],
+      "description": "Places related data together so common queries avoid remote shards or network hops.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P2",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/System-Design-and-AI-Concepts.md"
+      ],
+      "identified": "2026-11-29",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-083",
+      "title": "Blast radius",
+      "category": "Architecture",
+      "subcategory": "Blast radius",
+      "subtopics": [
+        "Blast radius",
+        "Design a rollout that can affect at most one cell at a time."
+      ],
+      "description": "Scope of components, workloads or users affected by a failure or change.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P3",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/System-Design-and-AI-Concepts.md"
+      ],
+      "identified": "2026-11-29",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-084",
+      "title": "Overload protection",
+      "category": "Architecture",
+      "subcategory": "Overload protection",
+      "subtopics": [
+        "Overload protection",
+        "What would you reject when a dependency has finite concurrency and p99 grows?"
+      ],
+      "description": "Bounds demand or sheds work before resources become saturated.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P3",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/System-Design-and-AI-Concepts.md"
+      ],
+      "identified": "2026-11-29",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-085",
+      "title": "Workload isolation",
+      "category": "Architecture",
+      "subcategory": "Workload isolation",
+      "subtopics": [
+        "Workload isolation",
+        "Separate low-latency traffic from long-running background jobs."
+      ],
+      "description": "Separates resource pools or failure domains so workloads cannot easily starve one another.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P3",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/System-Design-and-AI-Concepts.md"
+      ],
+      "identified": "2026-11-29",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-086",
+      "title": "Precomputation",
+      "category": "Architecture",
+      "subcategory": "Precomputation",
+      "subtopics": [
+        "Precomputation",
+        "Design a weekly recommendation summary with a freshness objective."
+      ],
+      "description": "Calculates results ahead of requests to reduce serving latency.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P3",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/System-Design-and-AI-Concepts.md"
+      ],
+      "identified": "2026-11-29",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-087",
+      "title": "Capacity planning",
+      "category": "Architecture",
+      "subcategory": "Capacity planning",
+      "subtopics": [
+        "Capacity planning",
+        "How would you prepare for a burst without assuming throughput scales linearly?"
+      ],
+      "description": "Estimates resources needed for anticipated workload and performance objectives.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P3",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/System-Design-and-AI-Concepts.md"
+      ],
+      "identified": "2026-11-29",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-088",
+      "title": "Cache representation",
+      "category": "Architecture",
+      "subcategory": "Cache representation",
+      "subtopics": [
+        "Cache representation",
+        "Compare storing object graphs with compact byte arrays."
+      ],
+      "description": "Physical or logical encoding of cached entries affecting memory and access cost.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P3",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/System-Design-and-AI-Concepts.md"
+      ],
+      "identified": "2026-11-29",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-089",
+      "title": "Memory locality",
+      "category": "Architecture",
+      "subcategory": "Memory locality",
+      "subtopics": [
+        "Memory locality",
+        "Why can traversing an ArrayList outperform a linked list despite the same Big O?"
+      ],
+      "description": "Accessing nearby or recently used memory to exploit CPU caches.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P3",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/System-Design-and-AI-Concepts.md"
+      ],
+      "identified": "2026-11-29",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-090",
+      "title": "Batch processing",
+      "category": "Architecture",
+      "subcategory": "Batch processing",
+      "subtopics": [
+        "Batch processing",
+        "Design a restartable daily reconciliation job."
+      ],
+      "description": "Processes bounded sets of data, often on a schedule.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P3",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/System-Design-and-AI-Concepts.md"
+      ],
+      "identified": "2026-11-29",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-091",
+      "title": "Stream processing",
+      "category": "Architecture",
+      "subcategory": "Stream processing",
+      "subtopics": [
+        "Stream processing",
+        "Compute five-minute counts when events arrive out of order."
+      ],
+      "description": "Continuously processes arriving events, often with state and windows.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P3",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/System-Design-and-AI-Concepts.md"
+      ],
+      "identified": "2026-11-29",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-092",
+      "title": "Distributed tracing",
+      "category": "Architecture",
+      "subcategory": "Distributed tracing",
+      "subtopics": [
+        "Distributed tracing",
+        "Trace an API request through a service, Kafka consumer and database."
+      ],
+      "description": "Correlates spans across services to follow an end-to-end request or event.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P3",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/System-Design-and-AI-Concepts.md"
+      ],
+      "identified": "2026-11-29",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-093",
+      "title": "Production workload replay",
+      "category": "Architecture",
+      "subcategory": "Production workload replay",
+      "subtopics": [
+        "Production workload replay",
+        "How do you replay payments without making real charges or leaking sensitive information?"
+      ],
+      "description": "Replays representative recorded traffic in a controlled environment to validate changes.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P3",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/System-Design-and-AI-Concepts.md"
+      ],
+      "identified": "2026-11-29",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-094",
+      "title": "Tokens",
+      "category": "AI",
+      "subcategory": "Tokens",
+      "subtopics": [
+        "Tokens",
+        "Why does the same number of words sometimes produce different token counts?"
+      ],
+      "description": "Units produced by a tokenizer; a token is not necessarily a word.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P5",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/System-Design-and-AI-Concepts.md"
+      ],
+      "identified": "2026-11-29",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-095",
+      "title": "Embeddings",
+      "category": "AI",
+      "subcategory": "Embeddings",
+      "subtopics": [
+        "Embeddings",
+        "Why must embeddings from incompatible models not be mixed indiscriminately?"
+      ],
+      "description": "Numerical vectors encoding features or meaning of an item.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P5",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/System-Design-and-AI-Concepts.md"
+      ],
+      "identified": "2026-11-29",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-096",
+      "title": "Attention",
+      "category": "AI",
+      "subcategory": "Attention",
+      "subtopics": [
+        "Attention",
+        "Explain the role of query, key and value in self-attention."
+      ],
+      "description": "Weights information from other positions to compute contextual representations.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P5",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/System-Design-and-AI-Concepts.md"
+      ],
+      "identified": "2026-11-29",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-097",
+      "title": "Transformer",
+      "category": "AI",
+      "subcategory": "Transformer",
+      "subtopics": [
+        "Transformer",
+        "What distinguishes a transformer block from an attention operation alone?"
+      ],
+      "description": "Neural architecture built from attention and feed-forward layers.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P5",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/System-Design-and-AI-Concepts.md"
+      ],
+      "identified": "2026-11-29",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-098",
+      "title": "Next-token prediction",
+      "category": "AI",
+      "subcategory": "Next-token prediction",
+      "subtopics": [
+        "Next-token prediction",
+        "Why does predicting a plausible next token sometimes produce incorrect answers?"
+      ],
+      "description": "Estimates probabilities of possible next tokens conditioned on context.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P5",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/System-Design-and-AI-Concepts.md"
+      ],
+      "identified": "2026-11-29",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-099",
+      "title": "Temperature",
+      "category": "AI",
+      "subcategory": "Temperature",
+      "subtopics": [
+        "Temperature",
+        "Would lowering temperature eliminate hallucinations? Why not?"
+      ],
+      "description": "Rescales logits before sampling; changes randomness rather than truthfulness.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P5",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/System-Design-and-AI-Concepts.md"
+      ],
+      "identified": "2026-11-29",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-100",
+      "title": "Context window",
+      "category": "AI",
+      "subcategory": "Context window",
+      "subtopics": [
+        "Context window",
+        "Design a strategy for a document too long to fit in context."
+      ],
+      "description": "Maximum token span available to a model invocation under its limits.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P5",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/System-Design-and-AI-Concepts.md"
+      ],
+      "identified": "2026-11-29",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-101",
+      "title": "Training",
+      "category": "AI",
+      "subcategory": "Training",
+      "subtopics": [
+        "Training",
+        "Distinguish training from inference and evaluation."
+      ],
+      "description": "Optimizes model parameters using examples and an objective.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P5",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/System-Design-and-AI-Concepts.md"
+      ],
+      "identified": "2026-11-29",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-102",
+      "title": "Fine-tuning",
+      "category": "AI",
+      "subcategory": "Fine-tuning",
+      "subtopics": [
+        "Fine-tuning",
+        "When would fine-tuning be better than RAG, and when not?"
+      ],
+      "description": "Further trains a pretrained model or adapters for a target behavior.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P5",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/System-Design-and-AI-Concepts.md"
+      ],
+      "identified": "2026-11-29",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-103",
+      "title": "RAG (retrieval-augmented generation)",
+      "category": "AI",
+      "subcategory": "RAG (retrieval-augmented generation)",
+      "subtopics": [
+        "RAG (retrieval-augmented generation)",
+        "Design RAG for tenant-specific documents with stale and conflicting information."
+      ],
+      "description": "Retrieves external evidence at inference time and supplies it to the model.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P5",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/System-Design-and-AI-Concepts.md"
+      ],
+      "identified": "2026-11-29",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-104",
+      "title": "Vector search",
+      "category": "AI",
+      "subcategory": "Vector search",
+      "subtopics": [
+        "Vector search",
+        "Compare exact search, ANN and keyword search for a large corpus."
+      ],
+      "description": "Finds vectors close to a query vector under a chosen similarity metric.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P5",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/System-Design-and-AI-Concepts.md"
+      ],
+      "identified": "2026-11-29",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-105",
+      "title": "Hallucination",
+      "category": "AI",
+      "subcategory": "Hallucination",
+      "subtopics": [
+        "Hallucination",
+        "How would you detect unsupported answers from an internal knowledge assistant?"
+      ],
+      "description": "Plausible but false or unsupported model output.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P5",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/System-Design-and-AI-Concepts.md"
+      ],
+      "identified": "2026-11-29",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-106",
+      "title": "Tool calling",
+      "category": "AI",
+      "subcategory": "Tool calling",
+      "subtopics": [
+        "Tool calling",
+        "Design an agent that can read orders but cannot issue unauthorized refunds."
+      ],
+      "description": "Model proposes a structured tool call; the application validates and executes it.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P5",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/System-Design-and-AI-Concepts.md"
+      ],
+      "identified": "2026-11-29",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-107",
+      "title": "Gradient descent",
+      "category": "AI",
+      "subcategory": "Gradient descent",
+      "subtopics": [
+        "Gradient descent",
+        "What happens with a learning rate that is too large or too small?"
+      ],
+      "description": "Iteratively updates parameters in a direction that reduces the objective.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P5",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/System-Design-and-AI-Concepts.md"
+      ],
+      "identified": "2026-11-29",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-108",
+      "title": "Quantization",
+      "category": "AI",
+      "subcategory": "Quantization",
+      "subtopics": [
+        "Quantization",
+        "How do you evaluate whether a quantized model is suitable for production?"
+      ],
+      "description": "Uses lower numerical precision for weights or activations to reduce resource cost.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P5",
+      "severity": "unassessed",
+      "evidence": "Prior study target. Independent recall has not been verified.",
+      "question_ids": [],
+      "sources": [
+        "Gaps/Domains/System-Design-and-AI-Concepts.md"
+      ],
+      "identified": "2026-11-29",
+      "last_assessed": null,
+      "minutes": 45,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "evidence": "Prior study target. Independent recall has not been verified."
+        }
+      ],
+      "repeat_requested": false
+    },
+    {
+      "id": "KG-109",
+      "title": "DeepEval for LLM evaluation",
+      "category": "AI",
+      "subcategory": "faithfulness",
+      "subtopics": [
+        "faithfulness",
+        "answer relevancy",
+        "contextual recall",
+        "human calibration"
+      ],
+      "description": "Explain DeepEval for LLM evaluation with a production example. Cover faithfulness, answer relevancy, contextual recall, human calibration.",
+      "knowledge": null,
+      "confidence": "Unassessed",
+      "priority": "P5",
+      "severity": "big",
+      "evidence": "Self-reported need to start from scratch. No independent assessment.",
+      "question_ids": [
+        "B03-10",
+        "B03-27"
+      ],
+      "sources": [
+        "Gaps/B01-2026-12-17.md",
+        "Gaps/Domains/System-Design-and-AI-Concepts.md"
+      ],
+      "identified": "2026-12-17",
+      "last_assessed": null,
+      "minutes": 120,
+      "status": "active",
+      "hands_on": true,
+      "eligible": true,
+      "practical_ability": "Untested",
+      "correct": 0,
+      "incorrect": 0,
+      "next_retest": null,
+      "prerequisites": [],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "evidence": "Self-reported need to start from scratch. No independent assessment."
+        }
+      ],
+      "repeat_requested": false
+    }
+  ]
+}

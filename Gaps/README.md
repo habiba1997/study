@@ -90,3 +90,9 @@ In live interviews (updated 2026-10-15): send batches of 2–3 discussion questi
 [Adapted B01 Part 1 evidence, ranked gaps and retests](B01-2026-12-17.md) · 15 scorable attempts, four explicit unknowns and one pending clarification. The first independent implementation review is still open.
 
 Prioritize concurrent collections and DeepEval (both self-reported), string identity and buffer locking, database plans and atomicity. Keep confidence separate from successful recall. Continue the existing labs and use the original B01-21 through B01-23 acceptance criteria. For new drills ask one decision at a time in plain English. Ask for a prediction before offering options.
+
+## Dynamic backend learning · 17 December 2026
+
+[Current priority queue](Knowledge-Gaps.md) · [Learning progress](Learning-Progress.md) · [Exam history](Exam-History.md) · [Data format and workflow](Tracker-Guide.md)
+
+This queue replaces the earlier fixed lesson plan. Java comes first. DeepEval is last. Coding remains separate.

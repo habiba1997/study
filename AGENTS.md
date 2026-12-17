@@ -1,0 +1,9 @@
+# Backend assessment workflow
+
+Use the current published review/b01-backend-2026-12-17 branch for the tracker until an explicit migration. Fetch current GitHub state before grading. Do not overwrite other work or merge without authorization.
+
+1. Grade the actual submitted wording and preserve source IDs. Keep unknowns and clarification separate from incorrect attempts. Log guesses and confidence independently. Do not infer implementation skill from recognition. Keep coding progress outside the lesson queue.
+2. Append each submission to Gaps/Exam-History.md with date, version, question, answer, confidence, correctness, gap ID and progress. Use a distinct attempt identifier to avoid counting a retry of the same grading operation twice.
+3. Match existing topics by meaning, aliases, exam IDs and source notes. Append dated history to Gaps/Gap-Tracker.json. Update evidence, correct and incorrect counts, last assessment, confidence, severity, priority, next retest and knowledge band only when supported. Use null for unassessed knowledge. Allocate a new permanent KG number only for a distinct lesson. Preserve previous attempts. Keep problem solving ineligible. Never add frontend or certification work to this queue.
+4. Mark improvement from independent recall. Preserve mastered rows. Reopen on later weaknesses, synchronize both mastery fields and record the reason. Only request another article explicitly. In Gaps/Learning-Progress.json update retest and reading fields only with evidence. Preserve every delivery field and history entry. Never infer learning from a sent email.
+5. Run python3 Gaps/tracker.py build then python3 Gaps/tracker.py check. Review the diff. Publish authorized tracker changes to the shared review branch without force. On a concurrent change retrieve latest, reconcile by permanent ID, regenerate and verify remotely. Keep the branch available to the scheduler.
