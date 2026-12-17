@@ -332,3 +332,68 @@ Preserve item IDs. For imported questions use the exact ID in the linked source.
 - **VAL-17** Wrap and delegate under the same interface. Adapter changes the interface.
 - **VAL-18** Elastic capacity and managed services versus variable cost and provider coupling.
 - **VAL-24** Valeo bank → 24
+
+
+## B11 — Keycloak and OAuth 2.0
+
+Grade explanations for correct reasoning, not matching these words. Do not penalize asking for clarification. Mark code-assisted answers and execution separately from independent recall. A correct guess is not strong evidence of mastery. For the four applied tasks use: plan only / implementation inspected / executed with evidence / independently explained. Record unknown, forgotten terminology and missing practice separately.
+
+- **B11-01** Keycloak login page in the redirect flow; the application should not collect the password.
+- **B11-02** Access token in Authorization: Bearer <token>; do not use the ID or refresh token.
+- **B11-03** OAuth 2.0 is delegated authorization; Keycloak implements authorization-server functions and also identity/authentication through OIDC.
+- **B11-04** Authentication establishes identity; authorization decides permitted actions.
+- **B11-05** An identity/authentication layer with ID tokens and defined identity claims; OAuth alone is not a login protocol.
+- **B11-06** Browser application is client, Keycloak authorization server/identity provider, Spring API resource server, user resource owner.
+- **B11-07** Keycloak product; OAuth/OIDC protocols/frameworks; JWT token format.
+- **B11-08** Realm is an isolated identity/configuration space; client represents an application/service.
+- **B11-09** Roles express permissions, client roles scoped to a client, groups organize users, scopes constrain/request access/claims; converter reads realm_access and selected resource_access roles.
+- **B11-10** No; token validity and authorization/object ownership are separate.
+- **B11-11** Browser redirects to Keycloak, user authenticates, code returns to registered callback, adapter exchanges code with PKCE, browser sends access token, API validates and authorizes.
+- **B11-12** Authorization code; client exchanges it at token endpoint.
+- **B11-13** Allowed callback location; exact/restricted registration prevents redirect/code theft.
+- **B11-14** Browser cannot keep a shared secret; bundled secret is readable.
+- **B11-15** Client creates random verifier and SHA256 base64url challenge, sends challenge at authorization and verifier at exchange.
+- **B11-16** Exchange fails with enforced PKCE; does not eliminate XSS/token theft or all redirect/session attacks.
+- **B11-17** Binds callback to initiating transaction, helps prevent CSRF; distinct from verifier-bound code exchange.
+- **B11-18** Binds ID token to authentication request and mitigates replay; state binds authorization response/transaction.
+- **B11-19** check-sso returns unauthenticated without forcing login; login-required forces login if needed.
+- **B11-20** Identity-provider session permits another authorization flow; each client receives appropriate tokens.
+- **B11-21** Access for API; ID for client authentication result; refresh for authorization server token renewal.
+- **B11-22** Three signed-JWT parts; decoding proves neither authenticity nor confidentiality; signed tokens normally readable.
+- **B11-23** Issuer, subject, audience, expiration, not-before; validate values/times as applicable.
+- **B11-24** Uses issuer public keys/JWKS and algorithm validation.
+- **B11-25** Issuer metadata/key discovery and issuer validation; audience requires appropriate separate validation.
+- **B11-26** Published public-key set; kid selects key; decoder refresh/caching supports rotation; availability and old-key policy matter.
+- **B11-27** Usually local signature/claim validation with cached keys; introspection is remote token-status validation.
+- **B11-28** Possession permits use; signatures do not prevent interception/replay or encrypt traffic.
+- **B11-29** 401 invalid/expired authentication; 403 authenticated but forbidden, subject to API conventions.
+- **B11-30** Reject wrong audience; ensure intended resource audience is validated.
+- **B11-31** Adapter lifecycle; bearer API requests; filter-chain/resource-server rules; roles-to-authorities mapping. Separate remembered answer from code-assisted revision.
+- **B11-32** Realm-wide roles versus roles for configured backend client; wrong client can omit or misinterpret permissions.
+- **B11-33** First matches ADMIN; second normally expects ROLE_ADMIN. Check custom prefix configuration.
+- **B11-34** Only authentication; request rules/method security/object checks required.
+- **B11-35** API does not use HTTP session for security context; identity-provider session may still exist.
+- **B11-36** Refresh if remaining validity below minimum; not a periodic schedule by itself.
+- **B11-37** Handle error, stop protected operation/re-authenticate as appropriate; avoid sending stale credentials/infinite refresh loops.
+- **B11-38** Session-status iframe detection disabled; JWT validation still applies; do not infer immediate logout detection.
+- **B11-39** OPTIONS checks browser cross-origin permission; separate from authentication/authorization and not protection against non-browser clients.
+- **B11-40** Consider automatically attached credentials, cookies, threat model; explicit bearer header avoids typical cookie-CSRF path, stateless cookie auth can still need protection.
+- **B11-41** Check bearer presence/type, expiry/clock, issuer, audience, signature/key/realm mismatch, config/network; redact secrets.
+- **B11-42** Inspect safe claims, configured client, prefixes, mapping, method/request/object rules; confirm actual token not stale.
+- **B11-43** Not necessarily; token validity persists absent status/revocation checks; short TTL, introspection/session policies/denylist tradeoffs.
+- **B11-44** Local validation may continue; login/refresh fail; discovery/unknown key needs can fail; configuration/version dependent.
+- **B11-45** Client credentials for suitable confidential service clients; service identity, not invented end-user identity.
+- **B11-46** Object-level ownership/tenant authorization; authentication/role checks alone insufficient.
+- **B11-47** Assess coherent code/PKCE/token/API-validation flow and honest evidence boundaries; no requirement to memorize names.
+- **B11-48** Requires actual execution evidence, public-client PKCE and restricted callbacks, working protected call; plan alone not completion.
+- **B11-49** 401 for invalid authentication; 403 for valid but disallowed role where enforced; audience scenario demonstrates configured validation.
+- **B11-50** Clear personal contribution, correct responsibilities/flow, no unsupported production/mastery claims; confidence scored separately.
+
+References for this addition:
+- [Keycloak JavaScript adapter](https://www.keycloak.org/securing-apps/javascript-adapter)
+- [Spring Security JWT resource server](https://docs.spring.io/spring-security/reference/servlet/oauth2/resource-server/jwt.html)
+- [OAuth 2.0](https://www.rfc-editor.org/rfc/rfc6749)
+- [PKCE](https://www.rfc-editor.org/rfc/rfc7636)
+- [OpenID Connect Core](https://openid.net/specs/openid-connect-core-1_0.html)
+
+Check behavior against the version used in the project; do not assume current documentation describes every historical default.
