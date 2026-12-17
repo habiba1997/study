@@ -458,3 +458,7 @@ For each case study, explain the original problem, bottleneck, rejected alternat
 ## Study method
 
 Start with short recall, then scenario reasoning, then independent implementation where relevant. Mark explanations heard separately from independently recalled or demonstrated. Preserve existing scores and do not infer mastery from completion of this reading.
+
+## 2026-12-17 · DeepEval
+
+Urgent, self-reported, unassessed. Start from scratch with B03-10 and B03-27. Design supported, contradictory and missing-context examples. Predict each metric separately, compare repeated evaluations with human labels and justify how to handle noisy release decisions. Keep synthetic fixtures and actual execution evidence separate.

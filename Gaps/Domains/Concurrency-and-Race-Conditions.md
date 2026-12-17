@@ -109,3 +109,7 @@ Prefer atomic conditional updates (for example decrement stock only where stock 
 ## Source basis
 
 The scenario inventory follows the Arabic text supplied by Habiba: database anomalies, business-logic races, memory/thread issues, distributed races and related liveness/locking hazards. The Java/Spring interview questions in the supplied posts add wait/notify, ReentrantLock, ReentrantReadWriteLock and CompletableFuture. Explanations and control choices are expanded study guidance; exact isolation semantics must be checked for the selected database.
+
+## 2026-12-17 · Java follow-up
+
+[B01 evidence](../B01-2026-12-17.md). B01-11 correctly rejected atomic increment by guess. Visibility intuition is present. Retest the indivisible operation boundary. B01-05 correctly identified synchronized calls. Implementation depth remains self-reported as urgent. Trace the receiver monitor and test a bounded append across two callers. For the separate concurrent collections gap, test an update to a shared key and a mutable value inside a concurrent map. No implementation score yet.
