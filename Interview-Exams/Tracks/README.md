@@ -13,8 +13,9 @@
 - [B09 — December senior Java interview bank](B09.md) · 35 items
 - [B10 — Interview algorithms, data and API practice](B10.md) · 19 items
 - [B11 — Keycloak, OAuth 2.0 and your login flow](B11.md) · 50 items
+- [B12 — Learning workflows and certificate failure recovery](B12.md) · 36 items
 
-373 items including deliberate revisits and 12 applied tasks in B01–B04. These totals count prompts, not distinct skills. Start B01 for prior interview recall. B02 tests version and lambda depth. B03 includes self-reported new subjects Playwright and DeepEval. B04 tests production decisions. B05–B08 preserve earlier backend IDs. B09–B10 draw on December and Valeo interview notes, with self-contained adaptations. B11 adds a progressive Keycloak/OAuth/OIDC assessment, including four applied tasks based on the e-commerce authentication flow. B01 is unchanged. Earlier mixed exams are historical only.
+409 items including deliberate revisits and 12 applied tasks in B01–B04. These totals count prompts, not distinct skills. Start B01 for prior interview recall. B02 tests version and lambda depth. B03 includes self-reported new subjects Playwright and DeepEval. B04 tests production decisions. B05–B08 preserve earlier backend IDs. B09–B10 draw on December and Valeo interview notes, with self-contained adaptations. B11 adds a progressive Keycloak/OAuth/OIDC assessment, including four applied tasks based on the e-commerce authentication flow. B01 is unchanged. Earlier mixed exams are historical only.
 
 Present one complete paper at once, with all options and no solutions. Accept nonsequential batches. Grade only submitted items against [the key](Backend-Key.md). Explain mistakes, keep unknown, tentative and skipped separate. Clarification carries no penalty. No need to answer one at a time.
 

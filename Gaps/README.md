@@ -80,3 +80,7 @@ In live interviews (updated 2026-10-15): send batches of 2–3 discussion questi
 ## 2026-12-07 follow-up
 
 - [Frontier models](Terminology/Frontier-Models.md): meaning of the term and what evidence a resume benchmarking claim requires.
+
+## Learning and certificate recovery practice
+
+[Worked journeys and failure scenarios](Domains/Learning-and-Certificate-Recovery.md) · [36 interview questions](../Interview-Exams/Tracks/B12.md)

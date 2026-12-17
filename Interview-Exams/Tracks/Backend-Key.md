@@ -397,3 +397,46 @@ References for this addition:
 - [OpenID Connect Core](https://openid.net/specs/openid-connect-core-1_0.html)
 
 Check behavior against the version used in the project; do not assume current documentation describes every historical default.
+
+## B12 — Learning workflows and certificate recovery
+
+[Exam](B12.md) · [Worked paths](../../Gaps/Domains/Learning-and-Certificate-Recovery.md)
+
+Grade submitted answers only. Give 0 for unsafe or absent reasoning, 1 for a correct mechanism, 2 for the mechanism plus a failure example and a verification step. Accept alternatives that preserve the invariant and explain the trade-off. Track confidence independently. Keep skipped items ungraded.
+
+- **B12-01** — Shared retrieval and selection. Official uses released formal evidence and current manager approval. Self is owner-only with employee activation. Include cache and certificate isolation.
+- **B12-02** — Hide unavailable actions, enforce session and origin, then check ownership and origin at data access. Deny deep links and file access without revealing private details.
+- **B12-03** — Three jobs. Two gaps resolve immediately. Carry partial valid options into fresh ranking. A final result can have fewer than three.
+- **B12-04** — Creation must evaluate terminal state itself. No gap worker will arrive. Test both organizer modes and one notification intent.
+- **B12-05** — Yes. The limit is per resource. Use category union, active capability matching and final filtering. Distinguish cached results from live calls.
+- **B12-06** — Check outbound criteria, cache eligibility, rank and actual duration. A still-eligible top result is valid. An over-cap result is stronger evidence.
+- **B12-07** — Promise handles asynchronous completion, queue schedules durable work, graph resumes stages. Explain what survives a process kill and what depends on Redis durability.
+- **B12-08** — Task graph loads, generates and completes. Search prepares, fans out and ranks. The locked plan transaction checks terminal gaps. The graph is not the queue consumer.
+- **B12-09** — Resume the same durable search from the saved boundary. Completed provider writes may survive. An unfinished node may repeat tools. Never promise one model bill per request.
+- **B12-10** — Reject a conflicting fingerprint. Scope keys by actor. Distinguish a concurrent identical request, completed replay and a genuinely new intent.
+- **B12-11** — Up to 30 simultaneous provider workers under the stated limits. Tool counts, quotas, other endpoints, latency and retries determine actual demand.
+- **B12-12** — Serialize on the parent row, check generation and terminal states, persist a unique dispatch intent per revision. Explain replay after commit.
+- **B12-13** — An outbox retains pending delivery. Replay with stable identity and idempotent consumers. Explain why a queue deduplication window alone is insufficient.
+- **B12-14** — Check gap generation and origin before applying results. Organizer output checks the plan revision. Ordering and evidence have distinct revision scopes.
+- **B12-15** — No matches reflects a completed empty search. Unavailable signals failure. Pending is unfinished. Avoid false success and preserve useful partial results.
+- **B12-16** — Discover live definitions, restrict to safe reads, validate arguments and revalidate bounded repairs. Treat untrusted descriptions as data.
+- **B12-17** — Only grounded URLs and valid indexes into known candidates. Map back to trusted records and check current document revisions.
+- **B12-18** — Retrieval may still use AI. Skip final organization. Compare the same candidate set with and without suggestions and measure relevance, user effort, cost and latency.
+- **B12-19** — One selected resource, both associations and the third gap highlighted with a required employee explanation. Verify the confirmed revision before approval.
+- **B12-20** — Trace method, browser path, web allowlist and forwarded path before changing service logic. Add positive and negative gateway tests.
+- **B12-21** — Reordering preserves approved content and progress keyed by resource identity. Reject stale order writes. Test a shared resource and a reload.
+- **B12-22** — Scoped permission for an operation, file, owner, revision and expiry. Retries, double clicks or two tabs can overlap. Expiry alone does not serialize them.
+- **B12-23** — Two writers pass an open-state read. A writes and scans, B overwrites. Atomically claim before storage. Add immutable object versions for stronger guarantees.
+- **B12-24** — One grant must have one writer. Two independent valid grants can still produce competing attachments. Lock the item and check for a live attachment before linking.
+- **B12-25** — Both may show uploading. One may have an orphan. Mark interrupted work failed, reconcile deletion, allow a fresh attempt. Distinguish single-instance recovery from a rolling deployment.
+- **B12-26** — Isolated, being checked, passed scan, linked to a completed resource, logically removed. Explain which states allow visibility and to whom.
+- **B12-27** — At 12:01 the claim is only 55 seconds old. At 12:02 it is stale. Returning to quarantine is separate from hourly retry. Scheduling and attempt budget affect actual time.
+- **B12-28** — Unknown verdict. Keep inaccessible. Automatic retries can end with quarantine. Alert, inspect scanner health and provide controlled recovery. Never silently accept.
+- **B12-29** — Only the current scanning attempt may settle. Guard status and attempt number. A stale response must update zero rows. Test deletion during a delayed response too.
+- **B12-30** — Reload evidence and preserve the accepted file for retry. If another attachment exists, require explicit deletion. Avoid rescanning or uploading by default.
+- **B12-31** — Deny the tombstoned file immediately and invalidate old grants. Retry cleanup separately. Monitor remaining bytes and retain audit evidence.
+- **B12-32** — A process-wide sweep cannot distinguish a dead peer from live work. Use leases, expiry, fencing, unique object keys and graceful draining. Test with two real instances.
+- **B12-33** — Exercise grant, content upload, real private storage, clean scan, attachment, authorized download, duplicate denial, removal and reattachment. A fake misses connectivity, credentials and real protocol behavior.
+- **B12-34** — Reauthorize each request and redemption, clear stale UI on denial. Already downloaded bytes cannot be recalled. Push invalidation is an optional UX improvement.
+- **B12-35** — Claim in a short transaction, perform I/O outside it, conditionally settle in another. Race two requests at a barrier. Assert one write, one accepted attachment and stable evidence after retries.
+- **B12-36** — Track queue age, pending outbox, last graph stage, provider errors, scan age, exhausted attempts and cleanup lag. Trace by opaque IDs. Explain alert ownership, safe replay and privacy.

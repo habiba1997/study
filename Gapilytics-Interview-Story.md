@@ -11,3 +11,7 @@ Use only contributions you can personally substantiate. This is a concise accoun
 **Evidence and limitation.** A six-request local comparison across three Java/Spring cases used a separate database and real local Gateway/MCP calls. The baseline returned the requested two links in two cases; model planning did so in one. Returned links met the specified duration bounds. This small run does not establish relative relevance: human review scores were not collected. The experiment is local and uncommitted as of 2026-12-01, with no PR or Jira Story yet.
 
 **Interview-ready phrasing.** “I investigated a Learning recommendation workflow that searched multiple MCP providers concurrently. LangGraph handled fan-out and result collection; provider workers discovered allowed tools, validated each call, and grounded links in real responses. I compared a deterministic request builder with model-generated provider requests using an isolated local benchmark. The first results showed dynamic filters working, but also more insufficient-result cases, so I kept quality claims limited and proposed a larger blind relevance evaluation before changing the default.”
+
+## Learning and certificate recovery practice
+
+[Worked journeys and failure scenarios](Gaps/Domains/Learning-and-Certificate-Recovery.md) · [36 interview questions](Interview-Exams/Tracks/B12.md)
