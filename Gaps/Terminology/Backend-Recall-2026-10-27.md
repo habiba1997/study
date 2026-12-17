@@ -100,3 +100,7 @@ LEFT JOIN orders o
 Sara appears once with o.id = NULL. Moving o.status = 'PAID' from ON to WHERE removes Sara, because NULL = 'PAID' is not true. A customer with several paid orders appears once per matching order; LEFT JOIN does not guarantee one output row per customer.
 
 Recall question: How do you return every customer together with only their paid orders, including customers with none? Answer: Put o.status = 'PAID' in ON and use LEFT JOIN. Why: it limits matches while preserving unmatched customers.
+
+## 2026-12-17 · Tenant and multi-tenancy
+
+B01-15 clarification. A tenant is a customer or organization whose users and data share an isolation boundary. Multi-tenancy lets one service support several such customers. Retest by asking what can go wrong when an orders query omits the tenant filter. Recheck nbf (B01-12) and heap dump (B01-16) without options. Both were forgotten during this round.

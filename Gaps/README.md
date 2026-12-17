@@ -84,3 +84,9 @@ In live interviews (updated 2026-10-15): send batches of 2–3 discussion questi
 ## Learning and certificate recovery practice
 
 [Worked journeys and failure scenarios](Domains/Learning-and-Certificate-Recovery.md) · [36 interview questions](../Interview-Exams/Tracks/B12.md)
+
+## 2026-12-17 · Backend diagnostic
+
+[Adapted B01 Part 1 evidence, ranked gaps and retests](B01-2026-12-17.md) · 15 scorable attempts, four explicit unknowns and one pending clarification. The first independent implementation review is still open.
+
+Prioritize concurrent collections and DeepEval (both self-reported), string identity and buffer locking, database plans and atomicity. Keep confidence separate from successful recall. Continue the existing labs and use the original B01-21 through B01-23 acceptance criteria. For new drills ask one decision at a time in plain English. Ask for a prediction before offering options.
