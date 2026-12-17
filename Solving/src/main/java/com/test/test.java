@@ -1,17 +1,17 @@
 package com.test;
 
-import java.util.Collections;
-import java.util.List;
-
 public class test {
 
-    public static void main(String[] args) {
-        List<String> names = Collections.singletonList("Ali");
-        names.add("Alddi");
+    class user implements Comparable<user> {
+        public int innt;
+        public String  t;
 
-        try(Recursion r = new Recursion() )
-        {
-
+        @Override
+        public int compareTo(user o) {
+            return o.innt - this.innt;
         }
+    }
+    public static void main(String[] args) {
+
     }
 }

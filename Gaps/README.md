@@ -76,3 +76,7 @@ In live interviews (updated 2026-10-15): send batches of 2–3 discussion questi
 ## 2026-12-08 supplied senior Java interview questions
 
 - [35-question practice bank](../Interview-Exams/Accenture-Senior-Java-2026-12-08.md): Maven/build, testing, core Java, collections, SQL, JPA, Spring and a hands-on substring problem. Several concepts already have broad coverage; this bank adds exact recall and practical prompts. These questions have not been answered or scored. Mix categories in future exams; keep the coding prompt hands-on.
+
+## 2026-12-07 follow-up
+
+- [Frontier models](Terminology/Frontier-Models.md): meaning of the term and what evidence a resume benchmarking claim requires.
