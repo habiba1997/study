@@ -84,3 +84,6 @@ In live interviews (updated 2026-10-15): send batches of 2–3 discussion questi
 ## Learning and certificate recovery practice
 
 [Worked journeys and failure scenarios](Domains/Learning-and-Certificate-Recovery.md) · [36 interview questions](../Interview-Exams/Tracks/B12.md)
+
+
+- [Short notes](Terminology/Short-Notes.md) · [Brief recall log](../Interview-Exams/Tracks/Brief-Progress.md)
