@@ -440,3 +440,63 @@ Grade submitted answers only. Give 0 for unsafe or absent reasoning, 1 for a cor
 - **B12-34** — Reauthorize each request and redemption, clear stale UI on denial. Already downloaded bytes cannot be recalled. Push invalidation is an optional UX improvement.
 - **B12-35** — Claim in a short transaction, perform I/O outside it, conditionally settle in another. Race two requests at a barrier. Assert one write, one accepted attachment and stable evidence after retries.
 - **B12-36** — Track queue age, pending outbox, last graph stage, provider errors, scan age, exhausted attempts and cleanup lag. Trace by opaque IDs. Explain alert ownership, safe replay and privacy.
+
+
+## Brief recall · 2026-12-18
+
+- **BR-01** — Growing the backing array copies elements occasionally. End additions are amortized O(1). Searching for a value can scan all n elements.
+- **BR-02** — The order was [2, 1]. Remove 1 from the tail. Peeking returns 2 without removing it, leaving [2].
+- **BR-03** — 32 signed bits give −2,147,483,648 through 2,147,483,647. Thirty million is well inside that range.
+- **BR-04** — Both operands are int, so the product overflows before widening. Use 50_000L * 50_000 for 2,500,000,000.
+- **BR-05** — Use map.computeIfAbsent('A', k -> new ArrayList<>()).add(name). The first call creates the list. A null mapping also triggers creation. Ali reuses the existing list.
+- **BR-06** — Both aliases see the addition. String is immutable, so concat leaves the original unchanged. Use its returned value.
+- **BR-07** — No. Try a fetch join or projection for this view, then compare SQL counts and returned data against the original.
+- **BR-08** — The direct call bypasses the proxy, so that annotation starts none. Move the boundary to a proxied public entry or call a separate injected bean.
+- **BR-09** — Filter status in ON so unpaid rows never match and the customer survives with NULL fields. WHERE removes the unmatched or unpaid rows.
+- **BR-10** — Zero is the first non-null value. If missing means unknown, defaulting invents a free price. Validate it instead.
+- **BR-11** — 1 and 0. The first counts the row. The second ignores the null order ID.
+- **BR-12** — Handle NULL as unknown, then test >= 90 before >= 60. Results are high, pass and unknown. CASE uses the first matching branch.
+- **BR-13** — Atomically move the due job into a leased processing set. Acknowledge after success and reclaim expired leases. Make the effect idempotent because retry is possible.
+- **BR-14** — Return a job ID and let a worker process it. Bound retries, isolate permanent failures in a dead-letter queue and alert. Replay safely after correction.
+- **BR-15** — JVM monitors are local. Use a conditional update where stock > 0 and check the row count. A shared lock coordinates pods but leases can expire, so enforce the invariant at storage.
+- **BR-16** — Rolling controls instance replacement. Canary controls exposure through routing. Compare errors and latency before expanding or rolling back.
+- **BR-17** — Reuse a stable operation key. Atomically record the key and effect, return the stored outcome on repeats and reject conflicting payloads.
+- **BR-18** — Update the database, invalidate or version the cache entry and bound staleness with expiry. Coalesce concurrent loads per key. Jitter spreads expiry across keys.
+- **BR-19** — Ask for the time window, peak rate, latency and saturation by tier. Scale if the app is constrained. Admit instances only after readiness succeeds.
+- **BR-20** — Asynchronous copies lag. Return the saved value or route the next read to the primary or a caught-up replica. Add replicas for measured read pressure.
+- **BR-21** — The origin supplies content on a miss. Share versioned public files at the edge. Bypass shared caching for private responses to avoid leaks.
+- **BR-22** — PUT targets the known resource and is idempotent. A create POST may allocate another ID on retry unless deduplicated.
+- **BR-23** — Propagate and log one correlation ID across calls. It links events. A separately enforced idempotency key prevents duplicate effects.
+- **BR-24** — At execution, verify permission and approval bound to the exact amount, payee and operation. Changed arguments require fresh approval.
+- **BR-25** — Check the schema, then verify the ID exists in the authorized candidate set. Valid structure alone cannot prove correctness.
+- **BR-26** — Use WHERE NOT EXISTS (SELECT 1 FROM orders o WHERE o.customer_id = c.id AND o.status = 'PAID'). A NULL in NOT IN can make the predicate unknown.
+- **BR-27** — No. Cast before multiplying. (long) a * b gives 3,600,000,000.
+- **BR-28** — 1 + 11 is too large even with the smallest partner. Drop 11. Then 1 + 7 is too small, so advance left to find 2 + 7.
+- **BR-29** — Sums are 7, 4 and 12. Subtract the outgoing value and add the incoming one. The sum always represents exactly the current three values.
+- **BR-30** — Stack returns B, queue returns A. The head is the first end. Push and pop both operate there.
+- **BR-31** — Freeze realistic queries, expected routes and evidence checks. Include failures from traces. Run both versions on the same set and compare accuracy, latency and cost per successful task.
+- **BR-32** — Group runs by thread ID. Capture redacted inputs, model and tool calls, outputs and errors. Link the plan, change and test evidence.
+- **BR-33** — No. Validate and handle the requested tool call. Treat length as potential truncation and recover within a bounded budget.
+- **BR-34** — Resolve the same interrupt concurrently. Assert a single atomic state transition, one side effect and refreshed status in both tabs.
+- **BR-35** — Discover and query the endpoint, treat returned content as untrusted evidence, then rank and verify results locally.
+- **BR-36** — Embeddings encode useful similarities numerically. Retrieve nearby vectors and check the text. Similarity does not guarantee truth or relevance.
+- **BR-37** — Combine keyword and vector retrieval. Merge and rerank results. Test both exact codes and paraphrases.
+- **BR-38** — Traverse instructor, mentor and teaching relationships. Retrieve supporting records and verify each edge.
+- **BR-39** — Assess relevance, retry with a better query or approved source, then abstain if evidence remains weak.
+- **BR-40** — A trained model uses reflection signals to decide when to retrieve and critique relevance and support. Check unsupported claims on a held-out set.
+- **BR-41** — Select an approved pricing tool, inspect the result and stop on evidence or a tool budget. Report unknown prices honestly.
+- **BR-42** — Index chart images or extracted tables with page references. Retrieve the chart and check axes, units and source values.
+- **BR-43** — Self-attention weights context from accessible tokens. River and loan supply different cues for the same word.
+- **BR-44** — An encoder can represent the input for matching. An autoregressive decoder predicts successive tokens using available context.
+- **BR-45** — Tokenization splits text into units. Budget instructions, history, tool results and output together. Retrieve the best candidates and trim irrelevant fields.
+- **BR-46** — Route, retrieve, rank and respond. Shared state holds query, source and raw results so each node can format what it needs independently.
+- **BR-47** — Resume the same thread from a checkpoint. Save preferences in a user-scoped store and supply relevant data to the model as needed.
+- **BR-48** — Use a router for clear classification into fixed branches. Delegate when branches need their own multi-step decisions and the benefit justifies overhead.
+- **BR-49** — Discover named MCP tools, pin reviewed configurations and allow only needed read tools. Enforce permissions server-side and exclude unrelated secrets.
+- **BR-50** — Specify query, allowed sources, time budget and output fields. Require a real candidate with a verified URL and matching constraints. Escalate if none qualifies.
+- **BR-51** — Planning examines options. The plan records scope, reasons, risks, checks and rollback. Review it before execution and validate the change separately.
+- **BR-52** — Repository policy, required reviewers and checks govern the merge. Route to the designated owner, fix failures and rerun checks before merging.
+- **BR-53** — Publish a step output as a job output. Declare the dependency with needs and read needs.plan.outputs.id for a job named plan.
+- **BR-54** — Check the resolved dependency version and rerun the relevant advisory check or targeted regression. Preserve the evidence with the change.
+- **BR-55** — Use an issue for actionable work and a discussion for open exploration. A branch isolates edits for review and checks.
+- **BR-56** — The staged snapshot is committed. Later edits remain local. Removing a merged branch tidies up references while integrated work remains in history.
